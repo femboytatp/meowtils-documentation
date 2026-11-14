@@ -1,5 +1,5 @@
 ---
-title: "Sider Component"
+title: "Slider Component"
 ---
 
 ---
