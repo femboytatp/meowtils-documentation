@@ -26,7 +26,7 @@ The only official places to download **Meowtils**:
 | **Forge 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 | **Ornithe 1.8.9** | <span class="mdi mdi-check-circle-outline soon"></span> | <span class="mdi mdi-check-circle-outline soon"></span> | <span class="mdi mdi-check-circle-outline soon"></span> |
 | **Lunar Client 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
-| **Badlion Client 1.8.9** | <span class="mdi mdi-check-circle-outline soon"></span> | <span class="mdi mdi-check-circle-outline soon"></span> | <span class="mdi mdi-circle-outline no"></span> |
+| **Badlion Client 1.8.9** | <span class="mdi mdi-check-circle-outline soon"></span> | <span class="mdi mdi-check-circle-outline soon"></span> | <span class="mdi mdi-circle-outline soon"></span> |
 
 <span class="mdi mdi-check-circle yes"></span> Supported
 <span class="mdi mdi-check-circle-outline soon"></span> Coming Soon
