@@ -17,6 +17,7 @@ export default defineConfig({
 			pagination: false,
 			head: [
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.meowtils.dev/meowtils.png' } },
+				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
 				{ tag: 'meta', attrs: { name: 'author', content: 'tatp' } },
 			],
 			social: [

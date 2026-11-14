@@ -10,9 +10,9 @@
 
 @media (min-width: 72rem) {
 	:root {
-		--sl-sidebar-width: 15rem;
-		--sl-content-width: 43rem;
-		--layout-gutter: max(0px, (100vw - 76rem) / 2);
+		--sl-sidebar-width: 18rem;
+		--sl-content-width: 49rem;
+		--layout-gutter: max(0px, (100vw - 88rem) / 2);
 	}
 	header.header {
 		padding-inline: calc(var(--sl-nav-pad-x) + var(--layout-gutter));
@@ -32,6 +32,20 @@
 	[data-has-sidebar][data-has-toc] .main-pane {
 		width: calc(100% - var(--sl-sidebar-width));
 	}
+}
+
+.sidebar-pane .top-level > li > a.large {
+	font-size: var(--sl-text-base);
+	font-weight: 600;
+}
+.sidebar-pane .top-level > li > a.large:not([aria-current='page']) {
+	color: var(--sl-color-white);
+}
+.sidebar-pane .top-level > li > a.large:not([aria-current='page']):is(:hover, :focus-visible) {
+	color: var(--sl-color-accent-high);
+}
+.sidebar-pane .top-level > li > a.large[aria-current='page'] {
+	color: var(--sl-color-text-accent);
 }
 
 main {
