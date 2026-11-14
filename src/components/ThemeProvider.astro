@@ -1,0 +1,7 @@
+<script is:inline>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		document.documentElement.dataset.theme = storedTheme === 'light' ? 'light' : 'dark';
+	})();
+</script>

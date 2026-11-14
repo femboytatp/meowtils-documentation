@@ -1,0 +1,13 @@
+tags:
+  blatant:
+    label: "Blatant"
+    description: "High-risk modules. They provide a significant advantage and may be detected by anticheats."
+    color: "#ff1744"
+  legit:
+    label: "Legit"
+    description: "No-risk modules. They provide no real advantage, or similar features exist in popular legit clients."
+    color: "#00c853"
+  safe:
+    label: "Safe"
+    description: "Low-risk modules. They may provide an advantage, but are client-side only and can't be detected."
+    color: "#00b0ff"

@@ -1,0 +1,32 @@
+/* Meowtils purple, ported from the Material palette */
+:root {
+	--sl-font: 'Roboto', sans-serif;
+	--sl-font-mono: 'Roboto Mono', monospace;
+}
+
+/* Dark mode */
+:root {
+	--sl-color-accent-low: #2b1650;
+	--sl-color-accent: #a65eff;
+	--sl-color-accent-high: #ccadff;
+	--sl-color-text-accent: #bd8cff; /* links, active sidebar item */
+}
+
+/* Light mode */
+:root[data-theme='light'] {
+	--sl-color-accent-low: #ecdfff;
+	--sl-color-accent: #a154ff;
+	--sl-color-accent-high: #4e1a94;
+	--sl-color-text-accent: #8a3ffc;
+}
+
+/* Material shows a line under h2, keep that */
+.sl-markdown-content .level-h2 {
+	border-bottom: 1px solid var(--sl-color-hairline);
+	padding-bottom: 0.3rem;
+}
+
+/* Logo is white, which disappears on the light header */
+:root[data-theme='light'] .site-title img {
+	filter: brightness(0);
+}
