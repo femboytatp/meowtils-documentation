@@ -2,15 +2,35 @@
 	--sl-color-white: #fff;
 	--sl-color-text: #fff;
 }
-
-:root {
-	--sl-sidebar-width: 20rem;
-	--sl-content-width: 60rem;
+:root[data-theme='dark'] .sidebar-content a:not([aria-current='page']),
+:root[data-theme='dark'] starlight-toc a:not([aria-current='true']),
+:root[data-theme='dark'] mobile-starlight-toc a:not([aria-current='true']) {
+	color: #fff;
 }
 
 @media (min-width: 72rem) {
-	.right-sidebar-panel {
-		margin-inline-start: auto;
+	:root {
+		--sl-sidebar-width: 15rem;
+		--sl-content-width: 43rem;
+		--layout-gutter: max(0px, (100vw - 76rem) / 2);
+	}
+	header.header {
+		padding-inline: calc(var(--sl-nav-pad-x) + var(--layout-gutter));
+	}
+	div.header {
+		grid-template-columns: minmax(calc(var(--sl-sidebar-width) - var(--sl-nav-pad-x)), auto) 1fr auto;
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--layout-gutter);
+	}
+	.main-frame {
+		padding-inline: calc(var(--layout-gutter) + var(--sl-sidebar-width)) var(--layout-gutter);
+	}
+	.right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		width: calc(100% - var(--sl-sidebar-width));
 	}
 }
 
