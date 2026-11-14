@@ -1,4 +1,3 @@
-/* Status icons used on the home page (were :material-...: shortcodes) */
 .mdi {
 	display: inline-block;
 	width: 1.3em;
@@ -31,7 +30,15 @@
 	color: #00a86b;
 }
 
-/* Borderless tables with a bullet between header cells (ported from Material) */
+.sl-markdown-content table:has(.mdi) {
+	display: table;
+	width: 100%;
+	table-layout: fixed;
+}
+.sl-markdown-content table:has(.mdi) th:first-child {
+	width: 34%;
+}
+
 .sl-markdown-content table:not([class]) {
 	border: 0;
 	box-shadow: none;
@@ -53,5 +60,6 @@
 	content: '•';
 	position: absolute;
 	right: 0;
-	transform: translateX(50%);
+	top: 50%;
+	transform: translate(50%, -50%);
 }
