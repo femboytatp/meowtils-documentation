@@ -1,0 +1,33 @@
+:root[data-theme='dark'] {
+	--sl-color-white: #fff;
+	--sl-color-text: #fff;
+}
+
+:root {
+	--sl-sidebar-width: 20rem;
+	--sl-content-width: 60rem;
+}
+
+@media (min-width: 72rem) {
+	.right-sidebar-panel {
+		margin-inline-start: auto;
+	}
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	min-height: calc(100vh - var(--sl-nav-height) - var(--sl-mobile-toc-height));
+}
+main > .content-panel:last-child,
+main > .content-panel:last-child > .sl-container {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+main > .content-panel:last-child > .sl-container {
+	width: 100%;
+}
+main > .content-panel:last-child footer {
+	margin-top: auto;
+}

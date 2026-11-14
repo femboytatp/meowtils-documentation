@@ -29,6 +29,7 @@ export default defineConfig({
 				'@fontsource/roboto-mono/400.css',
 				'./src/styles/color.css',
 				'./src/styles/extra.css',
+				'./src/styles/tweaks.css',
 			],
 			components: {
 				PageTitle: './src/components/PageTitle.astro',
@@ -37,9 +38,9 @@ export default defineConfig({
 				ThemeSelect: './src/components/ThemeSelect.astro',
 			},
 			plugins: [
-                                starlightThemeRapide(),
 				starlightTags(),
 				starlightImageZoom(),
+				starlightThemeRapide(),
 			],
 			sidebar: [
 			{ label: 'Introduction', link: '/' },
