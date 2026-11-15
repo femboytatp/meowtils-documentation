@@ -1,6 +1,9 @@
 :root[data-theme='dark'] {
 	--sl-color-white: #fff;
 	--sl-color-text: #fff;
+	--sl-hue-base: 232;
+	--sl-color-black: #1f2129;
+	--sl-rapide-ui-header-bg-color: rgb(31 33 41 / 0.8);
 }
 :root[data-theme='dark'] .sidebar-content a:not([aria-current='page']),
 :root[data-theme='dark'] starlight-toc a:not([aria-current='true']),
