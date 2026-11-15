@@ -16,17 +16,11 @@ html {
 	:root {
 		--sl-sidebar-width: 18rem;
 		--sl-content-width: 49rem;
-		--layout-gap: 10rem;
+		--layout-gap: clamp(1.5rem, (100vw - 2 * var(--sl-sidebar-width) - var(--sl-content-width) - 3rem) / 2, 10rem);
 		--layout-width: calc(
 			2 * var(--sl-sidebar-width) + var(--sl-content-width) + 3rem + 2 * var(--layout-gap)
 		);
 		--layout-gutter: max(0px, (100% - var(--layout-width)) / 2);
-	}
-	header.header {
-		padding-inline: calc(var(--sl-nav-pad-x) + var(--layout-gutter));
-	}
-	div.header {
-		grid-template-columns: minmax(calc(var(--sl-sidebar-width) - var(--sl-nav-pad-x)), auto) 1fr auto;
 	}
 	.sidebar-pane {
 		inset-inline-start: var(--layout-gutter);
@@ -42,6 +36,19 @@ html {
 	}
 	[data-has-sidebar][data-has-toc] .main-pane {
 		width: calc(100% - var(--sl-sidebar-width));
+	}
+}
+
+@media (min-width: 50rem) {
+	div.header {
+		display: flex;
+	}
+	div.header > div:has(> site-search) {
+		margin-inline-start: auto;
+		flex: 0 1 22rem; /* Search box */
+	}
+	div.header site-search {
+		width: 100%;
 	}
 }
 
