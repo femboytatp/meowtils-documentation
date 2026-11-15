@@ -24,6 +24,8 @@ export default defineConfig({
 			],
 			social: [
 				{ icon: 'github', label: 'Meowtils Repository', href: 'https://github.com/femboytatp/meowtils' },
+				{ icon: 'discord', label: 'Discord', href: 'https://discord.gg/XVrHPaMGGv' },
+				{ icon: 'external', label: 'Meowtils Website', href: 'https://meowtils.dev/' },
 			],
 			customCss: [
 				'@fontsource/roboto/400.css',

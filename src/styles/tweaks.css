@@ -8,6 +8,10 @@
 	color: #fff;
 }
 
+html {
+	scrollbar-gutter: stable;
+}
+
 @media (min-width: 72rem) {
 	:root {
 		--sl-sidebar-width: 18rem;
