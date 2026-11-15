@@ -10,6 +10,10 @@
 	--sl-color-gray-7: #1e1e1e;
 	--sl-color-black: #181818;
 	--sl-rapide-ui-header-bg-color: rgb(24 24 24 / 0.8);
+	--sl-rapide-ui-border-color: #2e2e2e;
+	--sl-color-backdrop-overlay: rgb(36 36 36 / 0.7);
+	--sl-rapide-ec-marker-bg-color: #262626;
+	--sl-rapide-ec-marker-border-color: #5a5a5a;
 }
 :root[data-theme='dark'] .sidebar-content a:not([aria-current='page']),
 :root[data-theme='dark'] starlight-toc a:not([aria-current='true']),
