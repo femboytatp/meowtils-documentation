@@ -2,7 +2,7 @@
 title: "Render Item Icon"
 ---
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 When rendering an icon on screen you should use [RenderGameOverlayEvent](/extensions/events/rendergameoverlayevent/).
 :::
 
@@ -14,7 +14,7 @@ This will render an item icon on your screen.
 
 ## Example
 
-:::tip[Tip]
+:::tip
 You should check **Minecraft.getMinecraft().currentScreen** to limit rendering your item so it only shows up when you want it to, like in the example below which will only render the item when no GUI is open.
 :::
 

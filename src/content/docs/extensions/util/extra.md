@@ -48,6 +48,6 @@ Util.parseIntFromString(String string, int start)
 
 Parses ints from a string by checking everything after your starting point, breaks at the end of the value.
 
-:::note[Example]{icon="document"}
+:::example
 If the string we want to parse a value from is `Kills: 9` we would put the start at `7`.
 :::

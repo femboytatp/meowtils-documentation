@@ -30,7 +30,7 @@ Changes text size for the HUD element.
 
 If enabled it will automatically reset all of your stats after each game, rather than storing your stats for this session.
 
-:::tip[Tip]
+:::tip
 It is generally recommended that you keep this disabled as Hypixel already displays the stats you get each game.
 :::
 

@@ -14,7 +14,7 @@ If you are personally safelisted, your safelist checkmark icon will instead be b
 
 `/safelist | /sl info <player>` - Shows if a player is safelisted.
 
-:::note[Example]{icon="document"}
+:::example
 /sl tatp
 :::
 

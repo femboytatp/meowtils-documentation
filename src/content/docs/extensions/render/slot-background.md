@@ -4,7 +4,7 @@ title: "Render Slot Background"
 
 This lets you render a colored background for items in inventory slots.
 
-:::note[Info]
+:::info
 This does not apply to hotbar slots or when you pick up the item.
 :::
 
@@ -34,7 +34,7 @@ RGB int, return what color you want it to render as. Supports alpha.
 
 You will need to register your implementation at init.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 SlotManager.register(new ExampleSlot());
 ```

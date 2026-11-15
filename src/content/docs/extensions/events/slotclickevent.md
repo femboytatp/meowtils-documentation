@@ -80,7 +80,7 @@ int getClickType()
 
 Returns click type.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use the click type enums shown above for clarity.
 :::
 
@@ -92,11 +92,11 @@ void setClickType(int clickType)
 
 Sets the current click type.
 
-:::caution[Warning]
+:::warning
 When changing click type you should make sure the button type is also set in a way that would align with how a vanilla client behaves.
 :::
 
-:::tip[Tip]
+:::tip
 It is recommended that you use the click type enums shown above for clarity.
 :::
 
@@ -110,7 +110,7 @@ int getClickedButton()
 
 Returns clicked button.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use the button type enums shown above for clarity.
 :::
 
@@ -122,11 +122,11 @@ void setClickedButton(int clickedButton)
 
 Sets the current clicked button.
 
-:::caution[Warning]
+:::warning
 When changing button type you should make sure the click type is also set in a way that would align with how a vanilla client behaves.
 :::
 
-:::tip[Tip]
+:::tip
 It is recommended that you use the button type enums shown above for clarity.
 :::
 
@@ -148,7 +148,7 @@ Returns true if click is set to be replaced.
 
 Replaces all clicks with middle clicks.
 
-:::tip[Tip]
+:::tip
 This prevents the clientside pick-up animation for items and allows you to click items faster since you no longer hold items, makes more of a difference when your latency is higher.
 :::
 

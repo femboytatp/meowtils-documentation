@@ -10,7 +10,7 @@ title: "What is Meowtils?"
 
 <img src="https://img.shields.io/github/downloads/femboytatp/meowtils/total?style=for-the-badge" alt="GitHub Downloads">   
 
-:::caution[Caution]
+:::warning[Caution]
 The only official places to download **Meowtils**:   
 
 - The official **Meowtils** website: [meowtils.dev](https://meowtils.dev/)   

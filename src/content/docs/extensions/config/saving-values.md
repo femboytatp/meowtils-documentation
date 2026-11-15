@@ -12,7 +12,7 @@ This saves a value to the **Meowtils** config file, commonly used for sub-compon
 
 3. You should generally keep it `public`.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public String mode = "Normal";
 ```

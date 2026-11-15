@@ -30,6 +30,6 @@ The packet loss in ms that is the threshold for an alert to be sent.
 
 Disables this module while you're in Hypixel limbo.
 
-:::danger[Bug]
+:::bug
 This only exists because you consistently get alerts while in Hypixel limbo. It is recommended that you keep this enabled.
 :::

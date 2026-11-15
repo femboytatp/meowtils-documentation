@@ -6,7 +6,7 @@ tags:
 
 #### Highlights dangerous projectiles.
 
-:::tip[Legit]{icon="approve-check-circle"}
+:::success[Legit]
 Expand options only change the visual size of the ESP, not the actual item hitbox size.
 :::
 

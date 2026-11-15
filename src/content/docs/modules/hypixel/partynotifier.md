@@ -6,11 +6,11 @@ tags:
 
 #### This sends a message in party chat if you are in a party, for selected features.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 In order for an alert message to be sent, the target module itself has to be enabled. **PartyNotifier** is simply a way to enable alerts for party chat, for targeted modules.
 :::
 
-:::tip[Tip]
+:::tip
 You can edit the messages, use the arguments starting with `#` for each message in order to replace the argument with specified type of information.
 :::
 

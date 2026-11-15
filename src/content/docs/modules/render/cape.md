@@ -18,7 +18,7 @@ tags:
 
 2. Type the file name of the custom cape in the text box, it does not need to include file extensions.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 The cape dimensions in the file has to match the vanilla dimensions, or else it will not render properly.
 :::
 
@@ -26,7 +26,7 @@ The cape dimensions in the file has to match the vanilla dimensions, or else it 
 
 Would render your selected cape on all players.
 
-:::danger[Bug]
+:::bug
 This will not override Optifine capes.
 :::
 

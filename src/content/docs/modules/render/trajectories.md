@@ -36,7 +36,7 @@ Highlights the place that your projectile is predicted to land on, either a bloc
 
 If you are currently targeting an entity this will recolor their box to be green instead of the color you set.
 
-:::tip[Tip]
+:::tip
 This is useful for extra visibility, in situations where you need to act quickly such as when shooting a bow.
 :::
 
@@ -44,7 +44,7 @@ This is useful for extra visibility, in situations where you need to act quickly
 
 This increases the size of the highlighted box for targets, when throwing a fireball, since fireballs usually have some AOE (area of effect).
 
-:::note[Info]
+:::info
 This only applies when targeting blocks, not entities. For entities it will display the regular size like any other projectile.
 :::
 

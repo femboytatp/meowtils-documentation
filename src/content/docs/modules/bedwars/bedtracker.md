@@ -24,7 +24,7 @@ The cooldown of alerts for each player.
 
 The distance from bed where it starts to alert for enemy players.
 
-:::note[Example]{icon="document"}
+:::example
 If this is set to **40** and an enemy player is 40 or less blocks away from your bed, it will alert.
 :::
 

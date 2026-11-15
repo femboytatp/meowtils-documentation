@@ -23,11 +23,7 @@
 	color: goldenrod;
 }
 .no {
-	color: var(--sl-color-gray-4);
-}
-:root[data-theme='light'] .yes,
-:root[data-theme='light'] .soon {
-	color: #00a86b;
+	color: #757575;
 }
 
 .sl-markdown-content table:has(.mdi) {
@@ -62,4 +58,32 @@
 	right: 0;
 	top: 50%;
 	transform: translate(50%, -50%);
+}
+
+.starlight-aside--note { --aside-color: #448aff; }
+.starlight-custom-aside--abstract { --aside-color: #00b0ff; }
+.starlight-custom-aside--info { --aside-color: #00b8d4; }
+.starlight-aside--tip { --aside-color: #00bfa5; }
+.starlight-custom-aside--success { --aside-color: #00c853; }
+.starlight-custom-aside--question { --aside-color: #64dd17; }
+.starlight-custom-aside--warning,
+.starlight-aside--caution { --aside-color: #ff9100; }
+.starlight-custom-aside--failure { --aside-color: #ff5252; }
+.starlight-aside--danger { --aside-color: #ff1744; }
+.starlight-custom-aside--bug { --aside-color: #f50057; }
+.starlight-custom-aside--example { --aside-color: #7c4dff; }
+.starlight-custom-aside--quote { --aside-color: #9e9e9e; }
+
+.sl-markdown-content .starlight-aside {
+	--sl-color-asides-border: var(--aside-color);
+	--sl-color-asides-text-accent: var(--aside-color);
+	--sl-rapide-asides-bg-color: color-mix(in srgb, var(--aside-color) 10%, transparent);
+	--sl-rapide-asides-link-color: var(--sl-color-text-accent);
+	--sl-rapide-asides-link-hover-color: var(--sl-color-accent-high);
+	border-color: var(--aside-color);
+	background-color: color-mix(in srgb, var(--aside-color) 10%, transparent);
+	color: var(--sl-color-text);
+}
+.sl-markdown-content .starlight-aside__title {
+	color: var(--aside-color);
 }

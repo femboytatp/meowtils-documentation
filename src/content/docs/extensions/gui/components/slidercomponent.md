@@ -1,5 +1,5 @@
 ---
-title: "Slider Component"
+title: "Sider Component"
 ---
 
 ---
@@ -39,7 +39,7 @@ The maximum value a slider can be dragged to.
 
 The amount it is incremented by while dragging.
 
-:::note[Example]{icon="document"}
+:::example
 While dragging the value would jump by 50 at a time:
 `0 → 50 → 100 → 150`
 :::
@@ -54,7 +54,7 @@ Set it to `null` for no value type to be displayed.
 
 The name of the `@Config` field.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public int delay = 100;
 ```
@@ -62,7 +62,7 @@ The name of the `@Config` field.
 
 ### Target type
 
-:::tip[Tip]
+:::tip
 For simplicity, you can stick to using `int` for whole numbers, and `float` for decimals in most cases.
 :::
 

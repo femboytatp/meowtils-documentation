@@ -44,7 +44,7 @@ If not overriden it will be false.
 
 You will need to register your commands on init.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
  CommandHandler.register(new ExampleCommand());
 ```

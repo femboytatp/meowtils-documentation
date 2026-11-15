@@ -12,7 +12,7 @@ tags:
 
 Click delay for depositing items.
 
-:::caution[Warning]
+:::warning
 Low delays may not act naturally and could be detected on stricter anticheats.
 :::
 

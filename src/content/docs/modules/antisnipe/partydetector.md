@@ -24,7 +24,7 @@ Counts and alerts how many players that were missed/couldn't be counted. This wo
 
 Displays missed players & missed parties on your HUD.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This cannot be 100% accurate as missed parties are only estimated depending on players that joined before you, and the max size of teams in your currently selected Bedwars mode.
 :::
 

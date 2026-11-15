@@ -8,7 +8,7 @@ This fires each time your client sends a packet to the server.
 
 **Cancellable =** `true`
 
-:::caution[Warning]
+:::warning
 Cancelling packets is not safe and can lead to non-vanilla client behaviour that may flag anticheats. Only cancel packets when you know what you are doing.
 :::
 

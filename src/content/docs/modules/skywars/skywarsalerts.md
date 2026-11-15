@@ -64,7 +64,7 @@ Select which items to alert for.
 - Corrupt Pearl
 - Time Warp Pearl
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This is based on prediction, in rare cases this may false flag because an item looks the same as what you have whitelisted.
 :::
 

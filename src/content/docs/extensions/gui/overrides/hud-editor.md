@@ -8,7 +8,7 @@ You can add your own HUD Elements to the **Meowtils** HUD Editor, this would all
 
 ---
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to add X & Y position `@Config` fields.
 
 [Saving Values](/extensions/config/saving-values/)
@@ -45,7 +45,7 @@ public HudEntry(@Nullable String name, Module owner, String xPosConfigField, Str
 
 This will be displayed while hovering the element in the editor, if set to `null` it will just show the module name instead.
 
-:::tip[Tip]
+:::tip
 You should use this when adding several HUD Elements in a single module, to distinguish which is which.
 :::
 
@@ -67,7 +67,7 @@ The element bounds, for this you should use **getHudBounds** shown below.
 
 ## Hud Bounds
 
-:::tip[Tip]
+:::tip
 There is really no right or wrong with this, you will just have to test and see what fits the best. This is just for controlling the bounds when hovering & dragging your element, when in HUD Editor.
 :::
 

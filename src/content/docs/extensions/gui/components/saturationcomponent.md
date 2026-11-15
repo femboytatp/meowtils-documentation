@@ -31,7 +31,7 @@ When using this component you should use `linkColor`, which lets you link severa
 linkColor(String redConfig, String greenConfig, String blueConfig)
 ```
 
-:::note[Example]{icon="document"}
+:::example
 **Linking one color:**
 
 ``` java
@@ -48,7 +48,7 @@ ColorLink color2 = linkColor("red2", "green2", "blue2");
 
 They require `@Config` fields for `red`, `green`, `blue`.
 
-:::note[Config Fields]{icon="document"}
+:::example[Config Fields]
 ``` java
 @Config public int red = 255;
 @Config public int green = 255;

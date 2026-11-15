@@ -2,7 +2,7 @@
 title: "Click Utility"
 ---
 
-:::caution[Warning]
+:::warning
 Certain anticheats may detect if you click constantly without randomization.
 :::
 

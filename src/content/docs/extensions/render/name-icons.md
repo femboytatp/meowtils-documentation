@@ -14,7 +14,7 @@ import wtf.tatp.meowtils.manager.icons.IconProvider;
 
 ### Overrides
 
-:::note[Info]
+:::info
 You can skip overriding these if you have no intentions of modifying the prefix/suffix. Additionally, tablist or nametag booleans will only return true if they are for the tablist/nametag. Check the example below.
 :::
 
@@ -34,7 +34,7 @@ String, used for setting suffix (what comes after) the player name.
 
 You will need to register your implementation at init.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 IconManager.register(new ExampleIcon());
 ```

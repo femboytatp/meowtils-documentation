@@ -2,7 +2,7 @@
 title: "Suggest Feature"
 ---
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to register a [GitHub account](https://github.com/signup), alternatively you can join [Mega's Discord Server](https://discord.gg/XVrHPaMGGv) for support.
 :::
 

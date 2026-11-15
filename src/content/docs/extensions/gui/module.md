@@ -4,7 +4,7 @@ title: "Module Setup"
 
 Modules will show up in a new category called **Extensions**, they will behave like any other module in **Meowtils**. You will also be able to add components to a module if you want to add settings.
 
-:::tip[Tip]
+:::tip
 You should generally make one **Extension** per module, to keep features separate. This is seen as the standard, however it is up to you as adding several modules to an **Extension** is still possible.
 :::
 
@@ -45,6 +45,6 @@ Change the module name to something relevant.
 
 Set the author (which would be you, or you + credits). This shows up in the tooltip.
 
-:::tip[Tip]
+:::tip
 If you don't want an author tag you can put it as `null`.
 :::

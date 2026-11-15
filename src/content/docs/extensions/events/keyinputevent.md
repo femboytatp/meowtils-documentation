@@ -8,7 +8,7 @@ This fires each time you press a key.
 
 **Cancellable =** `true`
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This only applies to keybinds that are set in **Minecraft settings**.
 :::
 

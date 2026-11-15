@@ -6,7 +6,7 @@ tags:
 
 #### Rolls nicks for you until a good one is found.
 
-:::caution[Warning]
+:::warning
 This is a bot, it is not a legit feature. However all it does is send chat messages, so it should generally be safe.
 :::
 
@@ -16,7 +16,7 @@ This is a bot, it is not a legit feature. However all it does is send chat messa
 
 Time to wait until rolling another nick.
 
-:::tip[Tip]
+:::tip
 It is recommended that you optimize delay with the ignore limbo kick option, to make it as efficient as possible without losing too much time to limbo kicks.
 :::
 
@@ -36,7 +36,7 @@ If you get kicked to limbo (usually due to spam) this will automatically go back
 
 Sends a chat message for each nick that is skipped.
 
-:::tip[Tip]
+:::tip
 You can do `/meowlog` to open the log if you want to see the full list of skipped nicks.
 :::
 
@@ -44,7 +44,7 @@ You can do `/meowlog` to open the log if you want to see the full list of skippe
 
 Searches for legacy nicks.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 These are extremely rare, you should not expect to ever get one however just in-case you should always keep this enabled.
 :::
 
@@ -64,7 +64,7 @@ Searches for nicks that only contain text, ignores underscores.
 
 Searches for nicks with a special prefix or suffix.
 
-:::note[Example]{icon="document"}
+:::example
 xX_Melon_Xx
 :::
 
@@ -94,6 +94,6 @@ Uses your custom word list.
 
 `>meow` - _If the nick ends with meow._
 
-:::note[Example]{icon="document"}
+:::example
 /nickbot add ?Meow will check if a nick contains the word "meow", and if so flag it as a good nick.
 :::

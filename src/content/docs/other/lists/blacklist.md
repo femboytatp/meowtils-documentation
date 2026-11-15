@@ -18,7 +18,7 @@ _The reasons should be separated by a space, with the exception of "legit scaffo
 
 `/blacklist info | /bl info <player\>` - Shows blacklist info.
 
-:::note[Example]{icon="document"}
+:::example
 /bl tatp autoblock killaura fakelag
 :::
 

@@ -8,7 +8,7 @@ This fires each frame.
 
 **Cancellable =** `false`
 
-:::tip[Tip]
+:::tip
 This should be used for rendering HUD overlays, which would be text in most cases.
 :::
 

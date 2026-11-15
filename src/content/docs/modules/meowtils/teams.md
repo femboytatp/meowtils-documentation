@@ -10,7 +10,7 @@ title: "Teams"
 
 Attempts to ignore players that might be bots, also known as AntiBot.
 
-:::note[Bots]{icon="question-circle"}
+:::question[Bots]
 This is usually used for modules that check players, such as alerts and stats. This will exclude potential anticheat bots and NPC's from real players.
 :::
 
@@ -34,7 +34,7 @@ Will not ignore any players even if they are bots.
 
 Will attempt to ignore players that are on the same team as you.
 
-:::note[Team]{icon="question-circle"}
+:::question[Team]
 This is usually used for modules where you don't want them to trigger for your own teammates, this checks a variety of information available to determine if they are a teammate or not. It may not be 100% accurate.
 :::
 
@@ -42,6 +42,6 @@ This is usually used for modules where you don't want them to trigger for your o
 
 Ignores players that are in your **Meowtils** friends list.
 
-:::note[Friends]{icon="question-circle"}
+:::question[Friends]
 This is usually used by modules where you may not want specific players to trigger, similar to the team check except you can manually exclude which players that should be ignored by adding them to your friends list.
 :::

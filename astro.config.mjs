@@ -4,6 +4,8 @@ import { unified } from '@astrojs/markdown-remark';
 import starlightTags from 'starlight-tags';
 import starlightImageZoom from 'starlight-image-zoom';
 import starlightThemeRapide from 'starlight-theme-rapide';
+import starlightMarkdownBlocks from 'starlight-markdown-blocks';
+import { asides } from './src/asides.mjs';
 
 export default defineConfig({
 	site: 'https://docs.meowtils.dev',
@@ -41,6 +43,7 @@ export default defineConfig({
 			plugins: [
 				starlightTags(),
 				starlightImageZoom(),
+				starlightMarkdownBlocks({ blocks: asides }),
 				starlightThemeRapide(),
 			],
 			sidebar: [

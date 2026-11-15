@@ -12,7 +12,7 @@ tags:
 
 Fetches and prints stats for warned players.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This only works when you are in a Bedwars or Skywars game, and only applies to Hypixel stats.
 :::
 
@@ -65,13 +65,13 @@ watchdog,
 anticheat
 ```
 
-:::note[Info]
+:::info
 This may not be 100% accurate, as it only checks if a name contains typical phrases that indicate a cheater or sniper.
 :::
 
 ## Check stats
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to use a valid API for [Stats](/modules/hypixel/stats/).
 :::
 

@@ -26,7 +26,7 @@ Only shows the next 2 events rather than all.
 
 Replaces numbers with roman numerals.
 
-:::note[Example]{icon="document"}
+:::example
 `3 → III`
 :::
 

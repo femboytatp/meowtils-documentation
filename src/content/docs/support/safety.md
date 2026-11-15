@@ -2,7 +2,7 @@
 title: "File Safety"
 ---
 
-:::caution[Warning]
+:::warning
 The only official places to download **Meowtils** is:   
 - [meowtils.dev](https://meowtils.dev/)   
 - [github.com/femboytatp/meowtils](https://github.com/femboytatp/meowtils)   
@@ -21,7 +21,7 @@ Like everything else, you should always be careful when running unknown files. I
 
 ## Meowtils Injectable
 
-:::note[Info]
+:::info
 This is not yet released.
 :::
 

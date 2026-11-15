@@ -12,7 +12,7 @@ tags:
 
 Changes the color of the ESP box.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This only applies to beds, obsidian will always have a dark purple color.
 :::
 

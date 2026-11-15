@@ -33,7 +33,7 @@ The name, should be relevant to what it changes.
 
 The name of the `@Config` field.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public boolean exampleSetting = false;
 ```

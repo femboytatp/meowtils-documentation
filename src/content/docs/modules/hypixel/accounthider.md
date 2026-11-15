@@ -6,7 +6,7 @@ tags:
 
 #### Allows you to visually hide certain information related to your account.
 
-:::danger[Bug]
+:::bug
 Custom name might not work for nametags when using Lunar Client, in this case it is recommended that you use Lunar Client's own nick hider feature instead.
 :::
 
@@ -26,7 +26,7 @@ The name it should be replaced with, supports color codes.
 
 You can also use the `/customname <name>` command.
 
-:::tip[Tip]
+:::tip
 You can check all existing color codes and their respective color with `/meowcolor`.
 :::
 

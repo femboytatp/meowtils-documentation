@@ -22,7 +22,7 @@ This fires each time a message appears in your chat.
 
 - **ACTION_BAR** - Action bar messages (above hotbar).
 
-:::tip[Tip]
+:::tip
 In most cases you should only use **CHAT**, which is what is normally used by default in Forge mods.
 :::
 
@@ -44,7 +44,7 @@ byte getType()
 
 Corresponding to current message type.
 
-:::tip[Tip]
+:::tip
 It is recommended to use the type enums shown above instead of a byte.
 :::
 

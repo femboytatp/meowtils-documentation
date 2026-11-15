@@ -2,7 +2,7 @@
 title: "Report Bug"
 ---
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to register a [GitHub account](https://github.com/signup), alternatively you can join [Mega's Discord Server](https://discord.gg/XVrHPaMGGv) for support.
 :::
 
@@ -12,7 +12,7 @@ This requires you to register a [GitHub account](https://github.com/signup), alt
 
 - Remove all your mods except for **Meowtils**.
 
-    :::note[Mod Conflicts]
+    :::info[Mod Conflicts]
     In some cases issues appear due to a mod conflict, if so you should still report this as a bug so we can investigate, as we can sometimes fix this conflict on our end. 
 
     **Make sure to specify that its due to a conflict and what mod was causing it in your bug report.**
@@ -20,19 +20,19 @@ This requires you to register a [GitHub account](https://github.com/signup), alt
 
 - Temporarily remove all **Extensions**.
 
-    :::note[Extensions]
+    :::info[Extensions]
     **Extensions** can cause issues or crashes, you should remove them to make sure they are not the reason. If an extension is at fault, you should contact the author of that extension instead.
     :::
 
 - Verify Hypixel language is set to `English`.
 
-    :::note[Language]
+    :::info[Language]
     Many features depend on scoreboard or chat text, make sure your **Hypixel** language is set to `English`.
     :::
 
 - Try a new instance of Minecraft.
 
-    :::note[New Instance]
+    :::info[New Instance]
     Sometimes a fresh instance can solve issues with launching.
 
     **How to create a fresh instance:**
@@ -48,13 +48,13 @@ This requires you to register a [GitHub account](https://github.com/signup), alt
 
 - Use the [official Minecraft launcher](https://www.minecraft.net/download).
 
-    :::note[Different Launcher]
+    :::info[Different Launcher]
     While most launchers that support Forge should generally work, some may not. Alternatively you could try using a different launcher from the one you are currently experiencing an issue with.
     :::
 
 - Reinstall Java.
 
-    :::note[Java]
+    :::info[Java]
     If you have issues with **crashing** try to re-install java.
 
     **Steps:**

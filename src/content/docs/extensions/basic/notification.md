@@ -12,7 +12,7 @@ NotificationManager.show(String title, String message, Type type, long time)
 NotificationManager.show(String title, float titleScale, String message, float messageScale, Type type, long time)
 ```
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This will not automatically adjust text for you, you will have to make sure your text isn't too long so it goes off-screen, etc.
 
 If setting custom scale; keep it within reasonable scale or else it will also not look correct.

@@ -9,6 +9,9 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 	.copyright {
 		margin-top: 1.5rem;
 		font-size: var(--sl-text-xs);
-		color: var(--sl-color-gray-4);
+		color: #8a8a8a;
+	}
+	:global([data-theme='light']) .copyright {
+		color: #6b6b6b;
 	}
 </style>

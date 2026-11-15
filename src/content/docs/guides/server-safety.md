@@ -2,7 +2,7 @@
 title: "Server Safety"
 ---
 
-:::note[Info]
+:::info
 **Meowtils** is **NOT** a cheat client, that is past our scope and we have no intentions of being associated as such.
 :::
 
@@ -10,7 +10,7 @@ Unlike other mods we do not forcefully restrict our features, even if they may b
 
 _While modules are specifically made to not cause any detection issues regardless by simulating vanilla game behaviour, certain modules do perform actions for you that, if used on strict anticheats, may end up causing issues. An example of this would be **AutoChest** with a low delay or certain **DelayRemover** options._
 
-:::caution[Warning]
+:::warning
 You are in complete control of what modules and settings you use, as well as which servers you play on. This is use at your own risk.
 
 **We are not responsible for your mistakes.**
@@ -26,11 +26,11 @@ Every module has a [Risk Label](/guides/server-safety/#risk-labels) that determi
 
 ## Risk Labels
 
-:::tip[Legit]{icon="approve-check-circle"}
+:::success[Legit]
 Legit modules are not considered to be unfair as they provide no real advantage, or because similar features already exist in popular legit modifications such as Lunar Client, they are considered **no-risk** modules.
 :::
 
-:::note[Safe]{icon="open-book"}
+:::abstract[Safe]
 While not guaranteed, safe modules may provide an unfair advantage, but they are client-side only which means they are considered **low-risk** modules as it is not possible to detect them.
 :::
 
@@ -46,7 +46,7 @@ These features are always enabled, but they do **not** provide any unfair advant
 
 There are many different commands, you may view all by doing `/meow`.
 
-:::note[Info]
+:::info
 Commands do not provide an unfair advantage.
 :::
 
@@ -54,6 +54,6 @@ Commands do not provide an unfair advantage.
 
 This prevents servers from looking through your directories to find files that may indicate you are cheating, or to attempt fingerprinting you.
 
-:::note[Info]
+:::info
 This is considered a security exploit and is already fixed by most modifications, such as the [Patcher Mod](https://sk1er.club/mods/patcher) and Lunar Client.
 :::

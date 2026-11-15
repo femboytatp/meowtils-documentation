@@ -1,5 +1,5 @@
 ---
-title: "Button Component"
+title: "Component"
 ---
 
 ---

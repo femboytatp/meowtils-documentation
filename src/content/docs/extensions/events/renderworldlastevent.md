@@ -8,7 +8,7 @@ This fires after world has been rendered, which is each frame.
 
 **Cancellable =** `false`
 
-:::tip[Tip]
+:::tip
 This should be used to render things at a fixed position, such as on players or for example text above a specific block.
 :::
 

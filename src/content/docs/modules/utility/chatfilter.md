@@ -14,7 +14,7 @@ Command: `/meowfilter`
 
 The name of your currently selected filter.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 You do not need to include the file extension.
 :::
 
@@ -44,11 +44,11 @@ The operators need to be **in front** of the text you want to filter, with no sp
 
 You can also put `!` in front of an operator, if so it is reversed. As an example `EQUALS` becomes `DOES NOT EQUAL`. These will all be documented below.
 
-:::note[Info]
+:::info
 Filters should be .txt files. Each line is handled separately, and text is case-insensitive.
 :::
 
-:::tip[Tip]
+:::tip
 You can use the `default.txt` filter as a reference.
 :::
 
@@ -60,7 +60,7 @@ You can use the `default.txt` filter as a reference.
 
 Any text after a comment will be ignored, a comment has to be at the start of a line. You can use comments to temporarily disable filter rules without having to delete them, or to document anything that is necessary, which is good practise if you plan to share your filter.
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 # This is a comment
 ```
@@ -76,7 +76,7 @@ You can limit your filter to only work on a specific server or gamemode, this is
 
 If you want it to work everywhere, you can leave this out or put it as `-all`.
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 -hypixel
 ```
@@ -90,7 +90,7 @@ If you want it to work everywhere, you can leave this out or put it as `-all`.
 
 You can combine conditions, as long as they are on the same line.
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 <Staff have banned an additional & >in the last 7 days.
 ```
@@ -104,7 +104,7 @@ You can combine conditions, as long as they are on the same line.
 
 `!?`: Does not contain
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 ?Watchdog has banned
 ```
@@ -118,7 +118,7 @@ You can combine conditions, as long as they are on the same line.
 
 `!=`: Does not equal
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 =You are AFK. Move around to return from AFK.
 ```
@@ -132,7 +132,7 @@ You can combine conditions, as long as they are on the same line.
 
 `!<`: Does not start with
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 <Teaming is not allowed
 ```
@@ -146,7 +146,7 @@ You can combine conditions, as long as they are on the same line.
 
 `!>`: Does not end with
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt
 >'s Network Booster)
 ```

@@ -53,7 +53,7 @@ Stacks messages by removing old chat messages and sending a new one instead.
 
 Hides the default pickup messages for resources.
 
-:::note[Example]{icon="document"}
+:::example
 Normally Hypixel shows a message such as "+3 Iron" after killing someone, this removes it as we already display all changes in chat.
 :::
 

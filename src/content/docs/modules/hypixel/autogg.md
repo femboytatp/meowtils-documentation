@@ -20,7 +20,7 @@ Toggle sending message on game end.
 
 Sends a random message from your list instead, overrides first & second message.
 
-:::note[Info]
+:::info
 Random messages exclude the last sent message, meaning it wont send the same message twice in a row.
 :::
 
@@ -40,7 +40,7 @@ Will send a second message after the first one if enabled.
 
 Sends after set delay, which uses the same start time as first message.
 
-:::note[Example]{icon="document"}
+:::example
 If both delays are set to 100ms, messages will be sent at the same time.
 :::
 
@@ -56,7 +56,7 @@ Toggle sending message on game start.
 
 Sends a random message from your list instead of the set message.
 
-:::note[Info]
+:::info
 Random messages exclude the last sent message, meaning it wont send the same message twice in a row. 
 :::
 
@@ -86,7 +86,7 @@ Will send the message when there is x seconds left until game start.
 
 `/autogl list` - Shows your entire list.
 
-:::tip[Tip]
+:::tip
 If the lists are too long to display, you can open the folder and edit these files directly instead.
 
 `/meowtilsfolder`

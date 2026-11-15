@@ -6,7 +6,7 @@ title: "Auto Updates"
 
 **If you want to disable auto-updates you can do so [HERE](/modules/meowtils/settings/).**
 
-:::tip[Tip]
+:::tip
 It is recommended that you keep these enabled, or that you manually update each new version that is available. Outdated versions may contain fatal bugs, instability issues, performance issues, and outdated features.
 :::
 
@@ -24,6 +24,6 @@ This also downloads the [MeowtilsAutoUpdate.jar](https://github.com/femboytatp/m
 
 This will just alert you in chat if you use an outdated version, and provide a link if you want to go download it manually.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to properly replace the jar, which if using Lunar Client also requires you to rename it.
 :::

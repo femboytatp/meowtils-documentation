@@ -20,7 +20,7 @@ Adjust how fast you can scroll in the GUI when a category is too long.
 
 Changes the scale for GUI, which may be necessary depending on monitor resolution.
 
-:::danger[Bug]
+:::bug
 Depending on resolution and GUI scale, there could be visual artifacts.
 :::
 
@@ -30,7 +30,7 @@ This lets you restrict which modules you're able to use, in case you want to pre
 
 You can read about risk labels [**HERE**](/guides/server-safety/).
 
-:::note[Info]
+:::info
 We make no attempts at forcefully restricting features, this is fully up to you, and you're able to change mode at any time.
 :::
 
@@ -46,7 +46,7 @@ Restricts modules that can be detected by anticheats, without restricting safe c
 
 Hides all modules that would be unfair, as this is based on what is generally considered allowed it cannot be 100% accurate since every server has their own set of rules.
 
-:::note[Example]{icon="document"}
+:::example
 **Hypixel** specifically disallows usage of **Freelook**, whilst most other servers generally allow it. That is why **Freelook** is not restricted even when using the **Legit** mode.
 :::
 

@@ -34,7 +34,7 @@ ColorUtil.getColor(int red, int green, int blue, int alpha)
 
 Returns **java.awt.Color** with alpha.
 
-:::tip[Tip]
+:::tip
 If updated a lot, you should always use this since the color is cached in order to prevent excessive allocations.
 :::
 
@@ -124,7 +124,7 @@ ColorUtil.convertFormatting(String text)
 
 Returns the string with converted Minecraft formatting codes, converts `&<code>` to `§<code>`. Will not convert `&` without a valid code.
 
-:::note[Example]{icon="document"}
+:::example
 **Converts to gold text:**   
 &6Meow → §6Meow
 

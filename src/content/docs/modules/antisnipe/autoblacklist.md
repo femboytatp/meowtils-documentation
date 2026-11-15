@@ -14,7 +14,7 @@ Will notify you when a player automatically gets added to the blacklist if they 
 
 ## For flags
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to also use the [AntiCheat Module](/modules/antisnipe/anticheat/) & [SniperWarning Module](/modules/antisnipe/sniperwarning/).
 :::
 
@@ -39,7 +39,7 @@ Will enable auto-blacklisting for reports.
 
 If you report someone using a `/report` command, it will add them to the blacklist with selected reasons, if none are selected it defaults to `cheating`.
 
-:::note[Info]
+:::info
 Most servers use the `/report` command, it will work on all of these.
 :::
 
@@ -47,7 +47,7 @@ Most servers use the `/report` command, it will work on all of these.
 
 If you report someone using `/wdr` or `/watchdogreport` it will add them to the blacklist with selected reasons, if none are selected it defaults to `cheating`.
 
-:::note[Info]
+:::info
 These commands are only used on Hypixel.
 :::
 

@@ -4,7 +4,7 @@ title: "Config"
 
 #### Currently selected Meowtils config.
 
-:::tip[Tip]
+:::tip
 To open the configs folder you can do ``/config folder``.
 :::
 
@@ -22,7 +22,7 @@ Loads currently selected config, this can also be used to reload the current con
 
 Creates a new config, uses the name that is currently selected in the text box.
 
-:::note[Info]
+:::info
 If a config by that name already exists, it will create a new config with the same name and an added number.
 :::
 
@@ -30,6 +30,6 @@ If a config by that name already exists, it will create a new config with the sa
 
 Copies the currently selected config.
 
-:::note[Info]
+:::info
 If you do not change the config name, this will create a copy with the same name and an added number.
 :::

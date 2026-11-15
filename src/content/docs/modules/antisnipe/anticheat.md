@@ -6,7 +6,7 @@ tags:
 
 #### Attempts to detect if a player is cheating.
 
-:::tip[Tip]
+:::tip
 Use the [AutoBlacklist Module](/modules/antisnipe/autoblacklist/) to blacklist players that flag the anticheat automatically.
 :::
 
@@ -28,7 +28,7 @@ Shows a button in the alert chat message that you can click, if clicked it will 
 
 Attempts to detect if a player is autoblocking, which means they are blocking and attacking at the same time.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 In certain cases swords may get stuck in the "blocking position" serverside, this would make the player flag even if they aren't using any cheats.
 :::
 
@@ -44,6 +44,6 @@ Attempts to detect if a player is performing multiple actions at the same time t
 
 Attempts to detect if a player is potentially using "legit scaffold", also known as bridge assist.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This is based on prediction, due to the nature of this check it may not be 100% accurate, however if someone flags several times within a short time period they are likely cheating.
 :::

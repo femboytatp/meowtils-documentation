@@ -20,7 +20,7 @@ This fires each client tick, which would normally be 20 times per second.
 
 - **POST** - After Minecraft ticks.
 
-:::tip[Tip]
+:::tip
 If you don't know which one to use, use **POST**. In most cases you will never need to use **PRE**.
 :::
 

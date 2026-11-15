@@ -8,7 +8,6 @@
 	color: #fff;
 }
 
-
 @media (min-width: 72rem) {
 	:root {
 		--sl-sidebar-width: 18rem;
@@ -17,7 +16,7 @@
 		--layout-width: calc(
 			2 * var(--sl-sidebar-width) + var(--sl-content-width) + 3rem + 2 * var(--layout-gap)
 		);
-		--layout-gutter: max(0px, (100vw - var(--layout-width)) / 2);
+		--layout-gutter: max(0px, (100% - var(--layout-width)) / 2);
 	}
 	header.header {
 		padding-inline: calc(var(--sl-nav-pad-x) + var(--layout-gutter));
@@ -40,6 +39,10 @@
 	[data-has-sidebar][data-has-toc] .main-pane {
 		width: calc(100% - var(--sl-sidebar-width));
 	}
+}
+
+.sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--sl-color-text-accent);
 }
 
 .sidebar-pane .top-level > li > a.large {

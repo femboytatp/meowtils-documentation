@@ -56,6 +56,6 @@ Toggles checking for murderers.
 
 Toggles checking for detectives.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This just checks if a player is holding a bow, as it is not possible to differentiate between detectives and survivors that acquired a bow.
 :::

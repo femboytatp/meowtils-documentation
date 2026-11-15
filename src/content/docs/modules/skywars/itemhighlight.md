@@ -56,7 +56,7 @@ Select which items to include when considering best items.
 
 ## Commands
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 The item lists use item ID's, not item names. You can toggle displaying item ID's by enabling it in Minecraft settings or by doing F3 + H at the same time.
 
 Example: `diamond_sword`

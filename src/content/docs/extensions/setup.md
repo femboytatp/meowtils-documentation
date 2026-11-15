@@ -4,7 +4,7 @@ title: "Setup"
 
 **Extensions** are very similar to a typical Forge mod, you can easily convert a Forge project to build a **Meowtils** extension however a simple example project will be provided below.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 If you need help, ask [**HERE**](/support/request-help/).
 :::
 
@@ -32,6 +32,6 @@ Your operating system likely has a tool to extract .zip files already, if not yo
 
 3. Rename the jar to match what you have defined in the **build.gradle**, by default this will be `meowtils.jar`.
 
-:::tip[Tip]
+:::tip
 If using [IntelliJ IDEA](https://www.jetbrains.com/idea/) you will be able to view the decompiled Meowtils.jar in your sidebar, this can be used as a reference.
 :::

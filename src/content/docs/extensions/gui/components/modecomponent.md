@@ -37,7 +37,7 @@ Array of modes that can be selected.
 
 The name of the `@Config` field.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public String exampleMode = "Mode 1";
 ```

@@ -10,7 +10,7 @@ tags:
 This is considered a cheat and may not bypass advanced anticheats.
 :::
 
-:::tip[Tip]
+:::tip
 AutoClicker modules in certain clients may break with this, if so you should whitelist swords/weapons in that specific client, and then ensure you don't have those items whitelisted in this module.
 :::
 
@@ -26,7 +26,7 @@ If you're able to interact through a player, they will be semi-transparent.
 
 Players will not be semi-transparent even if you're able to interact through them.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This does not apply to any other entities.
 :::
 
@@ -50,7 +50,7 @@ Will allow you to interact through players that are considered teammates, which 
 
 Will allow you to interact through players that are also not on your team.
 
-:::note[Info]
+:::info
 This automatically excludes players that are bots, which is based on [Teams Module](/modules/meowtils/teams/).
 :::
 
@@ -86,7 +86,7 @@ If enabled, **GhostHand** is able to activate while you aren't holding any items
 
 If enabled, **GhostHand** is able to activate while you are holding any block.
 
-:::tip[Tip]
+:::tip
 This can be used to place cobwebs directly on players, amongst other things.
 :::
 
@@ -102,7 +102,7 @@ If enabled, **GhostHand** is able to activate while you are holding bucket items
 
 - Lava bucket
 
-:::tip[Tip]
+:::tip
 This can be used to place liquids directly on players.
 :::
 
@@ -110,7 +110,7 @@ This can be used to place liquids directly on players.
 
 If enabled, **GhostHand** is able to activate while you are holding flint and steel.
 
-:::tip[Tip]
+:::tip
 This can be used to light fires directly on players.
 :::
 

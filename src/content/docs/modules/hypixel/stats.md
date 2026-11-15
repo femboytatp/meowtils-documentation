@@ -14,7 +14,7 @@ tags:
 
 Uses the Hypixel API to fetch stats.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to set a Hypixel API key in the [Settings Module](/modules/meowtils/settings/).
 :::
 
@@ -22,7 +22,7 @@ This requires you to set a Hypixel API key in the [Settings Module](/modules/meo
 
 Uses the [Abyss Overlay](https://github.com/Chit132/abyss-overlay) API for fetching stats, does not require any API key.
 
-:::caution[Warning]
+:::warning
 We simply provide the alternative for you to use this, but they likely do not intend for their API to be used this way, and if abused they might ban you.
 
 As long as it is used normally (loading stats ingame) you shouldn't run into any issues as this is what their overlay already does.
@@ -32,7 +32,7 @@ As long as it is used normally (loading stats ingame) you shouldn't run into any
 
 To prevent rate limits, stats are cached. This allows you to clear that cache.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 Only do this when you know what it leads to, as clearing cache could lead to further rate limits.
 :::
 
@@ -86,7 +86,7 @@ Colors the names for chat stats based on the team they're on, rather than their 
 
 ## Urchin
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This requires you to set a Coral API key in the [Settings Module](/modules/meowtils/settings/).
 :::
 
@@ -156,7 +156,7 @@ _Calculation: wins / losses._
 
 The winstreak they have.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This will only be displayed for players that actually have a winstreak visible, as players are able to hide winstreaks from the API.
 :::
 

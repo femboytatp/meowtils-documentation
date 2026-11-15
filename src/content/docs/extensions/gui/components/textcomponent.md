@@ -37,7 +37,7 @@ You can add a description, if added it will display it in gray text when nothing
 
 The name of the `@Config` field.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public String exampleText = "Meow";
 ```

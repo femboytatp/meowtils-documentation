@@ -2,7 +2,7 @@
 title: "Render HUD Text"
 ---
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 When drawing text on screen you should use [RenderGameOverlayEvent](/extensions/events/rendergameoverlayevent/).
 :::
 
@@ -32,7 +32,7 @@ This will automatically calculate the required offset depending on font type and
 
 ## Example
 
-:::tip[Tip]
+:::tip
 You should check **Minecraft.getMinecraft().currentScreen** to limit drawing your text so it only shows up when you want it to, like in the example below which will only draw the text when no GUI is open.
 :::
 

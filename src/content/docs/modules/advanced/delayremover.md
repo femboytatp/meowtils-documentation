@@ -28,7 +28,7 @@ Sets the delay of NoBreakDelay, lower delay would be faster but more obvious.
 
 This removes the "lag" after consuming items by releasing right click right after you have consumed the item for the required duration.
 
-:::tip[Legit]{icon="approve-check-circle"}
+:::success[Legit]
 All this does is cancel right click after set delay, this is a vanilla feature and is not detectable by any anticheats.
 :::
 
@@ -42,7 +42,7 @@ Sets an extra delay for NoUseDelay, which might be required when used on higher 
 
 Removes the delay that is applied if you miss a hit clientside. This makes pvp more similar to 1.7.
 
-:::caution[Risky]
+:::warning[Risky]
 This is technically detectable and should be used with caution. Most servers do not check for this, however some might do.
 :::
 
@@ -56,6 +56,6 @@ Removes the delay between jumps, meaning you can hold down jump key and it would
 
 The delay before another jump is allowed, in vanilla this delay would be 10 ticks.
 
-:::caution[Risky]
+:::warning[Risky]
 This is not known to be detected on any anticheats however it has no randomization which means it can potentially be detected in the future.
 :::

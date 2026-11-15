@@ -4,7 +4,7 @@ title: "Entrypoint"
 
 This is your main point of entry, it is called once when your **Extension** is loaded.
 
-:::note[Info]
+:::info
 You are required to register modules, classes with events, and so on.
 :::
 
@@ -16,7 +16,7 @@ You are required to register modules, classes with events, and so on.
 
 3. Name it `init`.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 public class Main {
 
@@ -29,13 +29,13 @@ public class Main {
 
 ## What do you need to register?
 
-:::tip[Tip]
+:::tip
 You should init your own stuff here as well.
 :::
 
 - [Modules](/extensions/gui/module/)
 
-    :::note[Example]{icon="document"}
+    :::example
     ``` java
     Extension.registerModule(new ExampleModule());
     ```
@@ -43,7 +43,7 @@ You should init your own stuff here as well.
 
 - [Events](/extensions/events/)
 
-    :::note[Example]{icon="document"}
+    :::example
     ``` java
     // Not needed for module classes - that is done automatically
     Extension.registerEvent(new ExampleHandler());
@@ -52,7 +52,7 @@ You should init your own stuff here as well.
 
 - [Commands](/extensions/basic/commands/)
 
-    :::note[Example]{icon="document"}
+    :::example
     ``` java
     CommandHandler.register(new ExampleCommand());
     ```
@@ -60,7 +60,7 @@ You should init your own stuff here as well.
 
 - [Slot Background](/extensions/render/slot-background/)
 
-    :::note[Example]{icon="document"}
+    :::example
     ``` java
     SlotManager.register(new ExampleSlot());
     ```
@@ -68,7 +68,7 @@ You should init your own stuff here as well.
 
 - [Name Icons](/extensions/render/name-icons/)
 
-    :::note[Example]{icon="document"}
+    :::example
     ``` java
     IconManager.register(new ExampleIcon());
     ```

@@ -12,7 +12,7 @@ This guide will briefly go over on how to use **Meowtils** ingame.
 
 By default the bind for opening the GUI is right shift. However this can be changed in the [GUI Module](/modules/meowtils/gui/).
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 If you are unable to open the GUI this way, you can either use the `/bind` command to bind it to another key, or by using the `/meowtilsgui` command to open the GUI for you.
 :::
 
@@ -50,7 +50,7 @@ The HUD Editor allows you to change the position of HUD Elements from modules. T
 
 It will display a preview for elements, you can hover over them to see a description of what module it comes from, and you can drag & drop them anywhere.
 
-:::note[Info]
+:::info
 Only HUD Elements in currently enabled modules will have a preview displayed.
 :::
 
@@ -58,7 +58,7 @@ Only HUD Elements in currently enabled modules will have a preview displayed.
 
 You may view a list of all commands by doing `/meow`.
 
-:::tip[Tip]
+:::tip
 If a command overrides a server command, you can use `/send <command>` to send it directly to the server, skipping client commands entirely.
 :::
 
@@ -66,6 +66,6 @@ If a command overrides a server command, you can use `/send <command>` to send i
 
 All files that **Meowtils** create, such as config file or lists will be located in your game directory, in its own **Meowtils** folder. You normally don't have to interact with these unless you want to add custom skins or capes.
 
-:::tip[Tip]
+:::tip
 You can open the **Meowtils** folder in-game by doing `/meowfolder`. 
 :::

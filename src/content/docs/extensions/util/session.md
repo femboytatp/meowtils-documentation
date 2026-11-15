@@ -4,11 +4,11 @@ title: "Session Utility"
 
 There are a few existing ways to check if the player is currently on a specific server or in a specific game.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 More modes will be added in the future. If you want you can post suggestions of what mode checks you would like to see added [**HERE**](/support/suggest-feature/).
 :::
 
-:::note[Info]
+:::info
 These are all based on scoreboard and may not work on every server.
 :::
 
@@ -116,7 +116,7 @@ Limited to Mineplex server.
 
 Checks if you are currently in Bedwars and which mode.
 
-:::note[Info]
+:::info
 These checks are mostly made for Hypixel and may not work properly on other servers.
 :::
 
@@ -134,7 +134,7 @@ Bedwars.ALL.isNotActive();
 
 Limited to all types of Bedwars modes, both lobby and in-game.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use this one if you want multi-server support, as it only requires the scoreboard title to contain `bedwars` or `bed wars`.
 :::
 
@@ -264,7 +264,7 @@ Limited to Bedwars one-block.
 
 Checks if you are currently in Skywars and which mode.
 
-:::note[Info]
+:::info
 These checks are mostly made for Hypixel and may not work properly on other servers.
 :::
 
@@ -282,7 +282,7 @@ Skywars.ALL.isNotActive();
 
 Limited to all types of Skywars modes, both lobby and in-game.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use this one if you want multi-server support, as it only requires the scoreboard title to contain `skywars` or `sky wars`.
 :::
 
@@ -328,7 +328,7 @@ Limited to Skywars mini mode.
 
 Checks if you are currently in Duels and which mode.
 
-:::note[Info]
+:::info
 These checks are mostly made for Hypixel and may not work properly on other servers.
 :::
 
@@ -346,7 +346,7 @@ Duels.ALL.isNotActive();
 
 Limited to all types of Duels modes, both lobby and in-game.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use this one if you want multi-server support, as it only requires the scoreboard title to contain `duels`.
 :::
 
@@ -380,7 +380,7 @@ Limited to Duels bedwars mode.
 
 Checks if you are currently in Mega Walls and which mode.
 
-:::note[Info]
+:::info
 These checks are mostly made for Hypixel and may not work properly on other servers.
 :::
 
@@ -398,7 +398,7 @@ MegaWalls.ALL.isNotActive();
 
 Limited to all types of Mega Walls modes, both lobby and in-game.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use this one if you want multi-server support, as it only requires the scoreboard title to contain `mega walls`.
 :::
 
@@ -432,7 +432,7 @@ Limited to Mega Walls in-game only, any mode.
 
 Checks if you are currently in Murder Mystery.
 
-:::note[Info]
+:::info
 These checks are mostly made for Hypixel and may not work properly on other servers.
 :::
 
@@ -450,6 +450,6 @@ MurderMystery.ALL.isNotActive();
 
 Limited to all types of Murder Mystery modes, both lobby and in-game.
 
-:::tip[Tip]
+:::tip
 It is recommended that you use this one if you want multi-server support, as it only requires the scoreboard title to contain `murder mystery`.
 :::

@@ -8,7 +8,7 @@ This fires each render tick, which is once per frame.
 
 **Cancellable =** `false`
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 You should always use [RenderGameOverlayEvent](/extensions/events/rendergameoverlayevent/) or [RenderWorldLastEvent](/extensions/events/renderworldlastevent/) for render modules. It is recommended that you only use this event when you need to update something faster than what is possible with client tick.
 :::
 
@@ -24,7 +24,7 @@ You should always use [RenderGameOverlayEvent](/extensions/events/rendergameover
 
 - **POST** - After Minecraft render tick.
 
-:::tip[Tip]
+:::tip
 If you don't know which one to use, use **POST**. In most cases you will never need to use **PRE**.
 :::
 

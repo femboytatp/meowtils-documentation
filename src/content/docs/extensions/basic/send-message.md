@@ -40,7 +40,7 @@ Meowtils.debugMessage(String message)
 
 Prints a message if debug mode is enabled.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 Debug mode is toggled with the `/meowdebug` command.
 :::
 
@@ -60,7 +60,7 @@ Meowtils.sendMessage(String message)
 
 This sends a message to the server with the prefix `Meow »`.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 This only sends messages to party chat, configured for **Hypixel**. This means it may not work on all servers and should generally be avoided unless this is your intention.
 :::
 
@@ -80,7 +80,7 @@ Sends specified message to the server.
 
 These are log messages that will not appear in chat, but in your log.
 
-:::tip[Tip]
+:::tip
 You should always log important things, which will help with debugging.
 :::
 
@@ -92,7 +92,7 @@ You should always log important things, which will help with debugging.
 Meowtils.info(String msg)
 ```
 
-:::note[Info]
+:::info
 Info log messages should be used for general things, for example to log actions such as what player you fetched stats for.
 :::
 
@@ -104,7 +104,7 @@ Info log messages should be used for general things, for example to log actions 
 Meowtils.warn(String msg)
 ```
 
-:::note[Info]
+:::info
 Warn log messages should be used for important things, or potential issues.
 :::
 
@@ -116,7 +116,7 @@ Warn log messages should be used for important things, or potential issues.
 Meowtils.error(String msg)
 ```
 
-:::note[Info]
+:::info
 Error log messages should be used for things that fail, but aren't potentially game-breaking.
 :::
 
@@ -128,7 +128,7 @@ Error log messages should be used for things that fail, but aren't potentially g
 Meowtils.fatal(String msg)
 ```
 
-:::note[Info]
+:::info
 Fatal log messages should be reserved for game-breaking issues that are fatal to your Extension, or even the whole game.
 :::
 

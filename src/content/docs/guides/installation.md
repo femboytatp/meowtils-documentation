@@ -2,7 +2,7 @@
 title: "Installation"
 ---
 
-:::note[Info]
+:::info
 **Meowtils** is a one-time installation, after following these steps it will always inject into your game at startup. 
 :::
 
@@ -18,7 +18,7 @@ _The **Auto-Updater** can still be disabled if you want to update manually._
 
 **If you already have Forge installed you can skip this step.**
 
-:::caution[Warning]
+:::warning
 You can use third-party launchers for **Forge**, such as [Prism Launcher](https://prismlauncher.org/) or [Feather Client](https://feathermc.com/), however these will have different installation steps.
 
 **Certain launchers may not be supported.**
@@ -35,7 +35,7 @@ You can use third-party launchers for **Forge**, such as [Prism Launcher](https:
 
 5. Launch your game once to create the necessary files, or manually navigate to your instance folder (by default, .minecraft), then create a folder called `mods`.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 If you are unable to run the .jar, you will need to install [Java](https://www.java.com/en/download/).
 :::
 
@@ -55,7 +55,7 @@ It is recommended that you check out [Basic Usage](/guides/basic-usage/) in orde
 
 ## **Lunar Client**
 
-:::note[Info]
+:::info
 If you have issues after uninstalling go to the section further down on this page.
 :::
 
@@ -83,7 +83,7 @@ If you have issues after uninstalling go to the section further down on this pag
 
     ![Meowtils Installer completed](../assets/installer-complete.png)
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 If you are unable to run the .jar, you will need to install [Java](https://www.java.com/en/download/).
 :::
 
@@ -117,7 +117,7 @@ Now launch Minecraft, **Meowtils** should be loaded.
 
 It is recommended that you check out [Basic Usage](/guides/basic-usage/) in order to learn how to use **Meowtils**.
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 If installation didn't work for you, follow the manual installation guide below.
 :::
 
@@ -125,7 +125,7 @@ If installation didn't work for you, follow the manual installation guide below.
 
 ## **Lunar Client Manual**
 
-:::caution[Warning]
+:::warning
 These steps require you to edit multiple files that you may not be familiar with, and if **anything** is done incorrectly it will fail. It is recommended that you use the **Meowtils Installer** shown above which automates all of this for you, if possible.
 
 **This is just a fall-back if the installer fails.**
@@ -147,7 +147,7 @@ These steps require you to edit multiple files that you may not be familiar with
 
 Edit the file path so it points towards the **Meowtils** jar.
 
-:::note[Example]{icon="document"}
+:::example
 ``` json
 {
   "mods": [
@@ -161,7 +161,7 @@ Edit the file path so it points towards the **Meowtils** jar.
 ```
 :::
 
-:::note[Info]
+:::info
 The path will look different depending on operating system, but on Windows it uses `\`, in this case you need to insert an extra `\` as an escape character. This is shown in the example above.
 :::
 
@@ -175,7 +175,7 @@ Agent json: `=C:\Users\tatp\Desktop\Meowtils-Lunar\agent-mods.json`
 
 Insert the correct path to each file, and then combine them.
 
-:::note[Example]{icon="document"}
+:::example
 ``` txt title="Combined Arguments"
 -javaagent:C:\Users\tatp\Desktop\Meowtils-Lunar\lunar-agent.jar=C:\Users\tatp\Desktop\Meowtils-Lunar\agent-mods.json
 ```
@@ -221,7 +221,7 @@ Simply remove the `Meowtils` jar from your mods folder.
 
     Go into the Lunar Launcher and clear out the **JVM Arguments**, which is where you put them during installation.
 
-:::danger[Failure]{icon="close"}
+:::failure
 If you are crashing after this, you need to delete the bake cache.
 
 **Steps:**

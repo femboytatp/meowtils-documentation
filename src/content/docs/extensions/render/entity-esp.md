@@ -2,7 +2,7 @@
 title: "Render Entity ESP"
 ---
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 When rendering visuals in your world you should use [RenderWorldLastEvent](/extensions/events/renderworldlastevent/).
 :::
 
@@ -56,7 +56,7 @@ Visually expands the box in Y direction.
 
 Visually expands the box in Z direction.
 
-:::tip[Tip]
+:::tip
 This automatically aligns the ESP boxes with the entity bounding boxes, however you can expand it if you want it to be more accurate as it sometimes varies. For example it is recommended that you expand it by 0.1 for players.
 :::
 

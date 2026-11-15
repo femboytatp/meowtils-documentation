@@ -27,12 +27,12 @@ opacity("Text opacity", "opacity");
 
 The name of the `@Config` field.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public float opacity = 50;
 ```
 :::
 
-:::tip[Tip]
+:::tip
 This can be used with [Convert Opacity](/extensions/util/color/) for ease of use.
 :::

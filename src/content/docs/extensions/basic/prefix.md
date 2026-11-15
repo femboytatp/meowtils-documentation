@@ -4,7 +4,7 @@ title: "Prefix"
 
 This allows you to change the prefix **Meowtils** uses for all messages.
 
-:::caution[Warning]
+:::warning
 Keep in mind this will conflict with other extensions if they also try to set prefix.
 :::
 

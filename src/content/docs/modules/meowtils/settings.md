@@ -20,7 +20,7 @@ More about **Auto-Updater** [**HERE**](/other/auto-updates/).
 
 Use smooth font for HUD elements and modules that render text in your world. If disabled the normal Minecraft font will be used instead.
 
-:::note[Info]
+:::info
 The GUI will always use smooth font regardless of this.
 :::
 
@@ -28,7 +28,7 @@ The GUI will always use smooth font regardless of this.
 
 Lets you copy chat messages by hovering over them and right clicking.
 
-:::danger[Important]
+:::bug[Important]
 Certain chat mods as well as Lunar Client may break this, which in that case you should use the copy chat feature provided by those mods instead.
 :::
 
@@ -40,7 +40,7 @@ Settings to customize the prefix shown in chat messages.
 
 Lets you customize the prefix for chat messages.
 
-:::tip[Tip]
+:::tip
 Use the `/theme` command to pick colors for Custom & Short themes.
 :::
 
@@ -90,7 +90,7 @@ Sends a chat message the first time you're in a world, each instance. Contains g
 
 Similar to start notifications this sends a chat message the first time you join a world for each instance, alerting you of potential mod conflicts or redundant mods. 
 
-:::tip[Tip]
+:::tip
 If you want to ignore potential mod conflicts you can safely disable this.
 :::
 
@@ -120,7 +120,7 @@ Different API keys that may be required for some features to work.
 
 ### Hypixel Key
 
-:::note[Hypixel API]
+:::info[Hypixel API]
 In order to use the Hypixel API you need a key.
 
 **How to obtain an API key:**
@@ -138,7 +138,7 @@ _Normal keys don't last forever and will have to be regenerated. You may also ne
 
 ### Coral Key
 
-:::note[Coral API]
+:::info[Coral API]
 In order to use Urchin you need a Coral API key.
 
 **How to obtain an API key:**

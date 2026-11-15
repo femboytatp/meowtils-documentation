@@ -8,7 +8,7 @@ Events allow you to hook into various things that happen in Minecraft. These wil
 
 Meowtils events are very similar to Forge events, however there are a few notable differences which will be explained below alongside some examples.
 
-:::caution[Warning]
+:::warning
 In order for your Extension to be compatible with different clients, you must only use **Meowtils** events. Any Forge events (@SubscribeEvent annotated) will only work on Forge, or when they are supported by the client itself".
 :::
 
@@ -22,11 +22,11 @@ Like Forge, an event method has to be a public method that returns void, the act
 
 You will need to register classes that contain events.
 
-:::note[Info]
+:::info
 You do not need to register module classes to the event bus, as this will be done automatically. This only applies to additional classes where you use events.
 :::
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 Extension.registerEvent(new ExampleHandler());
 ```
@@ -50,7 +50,7 @@ As shown in the example below you are able to set event priority, same as Forge.
 
 - `LOWEST`
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @EventTarget(priority = EventPriority.HIGHEST)
 public void onClientTick(ClientTickEvent event)...
@@ -63,7 +63,7 @@ public void onClientTick(ClientTickEvent event)...
 
 Like Forge your event requires a parameter, the type would be the event you are listening to.
 
-:::note[Example]{icon="document"}
+:::example
 `ClientTickEvent`
 :::
 
@@ -71,7 +71,7 @@ Like Forge your event requires a parameter, the type would be the event you are 
 
 The parameter name can be anything and it is just used for your event method to "access" the event.
 
-:::note[Example]{icon="document"}
+:::example
 Normally you would name this "event" or "e".
 
 `public void (ClientTickEvent event)...`
@@ -91,7 +91,7 @@ Event phases determine when events are fired, usually this would have **PRE** & 
 
 Similarly to phases, this determines when a specific event should fire. Usually this would be used for selecting whether or not you should fire your event during world load/unload, or which type of chat message you should listen to.
 
-:::tip[Tip]
+:::tip
 In order to prevent your events from firing more than wanted you should always strictly enforce properties. Generally you should only run `ClientTickEvent|RenderTickEvent` on **POST**, and `ChatReceivedEvent` with **CHAT**.
 :::
 
@@ -99,7 +99,7 @@ In order to prevent your events from firing more than wanted you should always s
 
 Events will usually have their own methods, in the example below we will use `getPhase()` in ClientTickEvent to check the current tick phase.
 
-:::note[Info]
+:::info
 All events will have available methods documented on its own page.
 :::
 
@@ -111,7 +111,7 @@ You can cancel some events, which would prevent actions from being performed.
 event.setCancelled(true);
 ```
 
-:::danger[Important]
+:::bug[Important]
 You should only cancel events when you know what you are doing and what it would lead to.
 :::
 
@@ -119,7 +119,7 @@ You should only cancel events when you know what you are doing and what it would
 
 This is an example of a ClientTickEvent that would print a message saying "Hello, player!" in your own chat, every Minecraft tick (20 times a second).
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 In this case we also check if the local player or world is null, since there is no point in sending a message if there is no chat visible. In some cases this will also prevent crashes, for example if you try to access a player that currently doesn't even exist.
 :::
 

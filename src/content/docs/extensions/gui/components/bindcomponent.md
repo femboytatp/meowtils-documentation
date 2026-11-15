@@ -27,7 +27,7 @@ bind("Example bind", "exampleKey");
 
 The name of the `@Config` field.
 
-:::note[Example]{icon="document"}
+:::example
 ``` java
 @Config public int exampleKey = 0;
 ```

@@ -15,7 +15,7 @@ This checks if a player is a bot, also known as AntiBot. This uses the **Meowtil
 
 ## Existing Modes
 
-:::caution[Warning]
+:::warning
 While this generally works on most servers, it can always fail if a server changes how they handle things or if it is configured incorrectly.
 :::
 
@@ -40,7 +40,7 @@ TeamUtil.isTeam(EntityPlayer player)
 
 This is used to determine if a player is on the same team as you or not.
 
-:::caution[Warning]
+:::warning
 This attemps several different methods to check if a player is your teammate or not, such as depending on name color or armor color. However it may not always be accurate which depends on server & gamemode.
 
 If this is the case you should implement your own team check designed for that specific scenario.

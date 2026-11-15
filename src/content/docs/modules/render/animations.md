@@ -22,7 +22,7 @@ Always block during swing.
 
 Only block while also holding down rightclick, this polls clicks outside of Minecraft in order to be compatible with clients such as Vape.
 
-:::danger[Bug]
+:::bug
 This will only work on Windows.
 :::
 
@@ -30,7 +30,7 @@ This will only work on Windows.
 
 This only blocks if you have not recently pressed right or left click but is still swinging your arm.
 
-:::danger[Bug]
+:::bug
 This will only work on Windows.
 :::
 

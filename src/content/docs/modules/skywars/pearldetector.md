@@ -16,7 +16,7 @@ Change the color of HUD element, for your own timer.
 
 This controls when your own timer starts counting down if you threw a time-warp pearl.
 
-:::tip[Tip]
+:::tip
 Try **On message** mode first, and if that doesn't work change to **On click** mode.
 :::
 

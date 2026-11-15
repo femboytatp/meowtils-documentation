@@ -8,13 +8,13 @@ An **Extension** is an external file that is loaded by **Meowtils**, it acts as 
 
 Modules from extensions will show up in a new category called `Extensions`.
 
-:::danger[Danger]
+:::danger
 Extensions have very few limitations, they have the same permissions as Minecraft does. This means they may execute unwanted or malicious code.
 
 **ONLY DOWNLOAD EXTENSIONS FROM TRUSTED SOURCES**
 :::
 
-:::note[Note]{icon="pencil"}
+:::note{icon="pencil"}
 These docs make the assumption that you have at least **some** past experience with java and Minecraft in general.
 :::
 
@@ -42,7 +42,7 @@ These docs make the assumption that you have at least **some** past experience w
 
 To use an Extension, simply put it in the **extensions** folder located in the **meowtils** folder in your game directory. You can also open this folder ingame by doing `/extensions`.
 
-:::note[Info]
+:::info
 Extensions end with .meowtils
 :::
 
@@ -56,7 +56,7 @@ You can also add, remove, or swap Extensions during runtime and then do `/reload
 
 Generally you should only register one module per extension, and not combine several unrelated features into one extension.
 
-:::tip[Tip]
+:::tip
 It is recommended that you follow standards for clarity and for your own convenience.
 :::
 
@@ -70,6 +70,6 @@ You can use any java decompiler to decompile an Extension to verify what the cod
 
 There are many programs that can be used for decompiling, but also some online websites. [This is an example of an online decompiler](https://www.javadecompilers.com/) which doesn't require any downloads at all.
 
-:::tip[Tip]
+:::tip
 Some decompilers may only allow files with the .jar file extension, in that case you can temporarily rename it from **Extension.meowtils** to **Extension.jar** and it should work. This will not corrupt the file.
 :::

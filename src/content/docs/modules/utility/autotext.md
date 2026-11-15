@@ -16,7 +16,7 @@ Keeps sending the message as long as bind is held.
 
 This text will be sent when a keybind is pressed.
 
-:::tip[Tip]
+:::tip
 You can include `/` to automatically send commands.
 :::
 
