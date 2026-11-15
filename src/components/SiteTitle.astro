@@ -1,10 +1,12 @@
 ---
 import logo from '../content/docs/assets/meowtils.png';
+import logoHover from '../content/docs/assets/meowtils_cute.png';
 const { siteTitleHref } = Astro.locals.starlightRoute;
 ---
 
 <a href={siteTitleHref} class="site-title sl-flex">
-	<img alt="" src={logo.src} width={logo.width} height={logo.height} />
+	<img class="logo" alt="" src={logo.src} width={logo.width} height={logo.height} />
+	<img class="logo-hover" alt="" src={logoHover.src} width={logoHover.width} height={logoHover.height} />
 	<span translate="no">Meowtils<span class="title-suffix"> Documentation</span></span>
 </a>
 
@@ -30,6 +32,14 @@ const { siteTitleHref } = Astro.locals.starlightRoute;
 			object-fit: contain;
 			object-position: 0 50%;
 		}
+	}
+
+	.logo-hover,
+	.site-title:hover .logo {
+		display: none;
+	}
+	.site-title:hover .logo-hover {
+		display: block;
 	}
 
 	@media (max-width: 50rem) {
