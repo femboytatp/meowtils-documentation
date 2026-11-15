@@ -12,7 +12,7 @@
 	:root {
 		--sl-sidebar-width: 18rem;
 		--sl-content-width: 49rem;
-		--layout-gap: 8rem;
+		--layout-gap: 10rem;
 		--layout-width: calc(
 			2 * var(--sl-sidebar-width) + var(--sl-content-width) + 3rem + 2 * var(--layout-gap)
 		);
