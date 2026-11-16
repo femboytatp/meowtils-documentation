@@ -12,7 +12,7 @@ If you need help, ask [**HERE**](/support/request-help/).
 
 ### 1: Download project
 
-[Download the **ExampleExtension**](https://github.com/femboytatp/meowtils-documentation/releases/download/ExampleExtension/ExampleExtension.zip).
+[Download the **ExampleExtension**](https://github.com/femboytatp/example-extension).
 
 ### 2: Extract the project
 
