@@ -22,11 +22,11 @@ The only official places to download **Meowtils**:
 
 | **Supports** | Windows | Linux | Mac |
 | ------ | :-----: | :---: | :-: |
-| **Vanilla 1.8.9** | <span class="mdi mdi-check-circle-outline yes"></span> | <span class="mdi mdi-check-circle-outline yes"></span> | <span class="mdi mdi-check-circle-outline yes"></span> |
+| **Vanilla 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 | **Forge 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
-| **Ornithe 1.8.9** | <span class="mdi mdi-check-circle-outline yes"></span> | <span class="mdi mdi-check-circle-outline yes"></span> | <span class="mdi mdi-check-circle-outline yes"></span> |
+| **Ornithe 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 | **Lunar Client 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
-| **Badlion Client 1.8.9** | <span class="mdi mdi-check-circle-outline yes"></span> | <span class="mdi mdi-check-circle-outline yes"></span> | <span class="mdi mdi-check-circle-outline yes"></span> |
+| **Badlion Client 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 
 <span class="mdi mdi-check-circle yes"></span> Supported
 <span class="mdi mdi-check-circle-outline soon"></span> Coming Soon
