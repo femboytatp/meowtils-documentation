@@ -4,10 +4,6 @@ title: "What is Meowtils?"
 
 **Meowtils** is a Minecraft utility mod with features that are focused towards specific servers and gamemodes, as well as general quality of life enhancements that can be useful anywhere.
 
-:::note[Note]
-Currently WIP. Latest update does not have all features, changes, etc, listed yet!!
-:::
-
 ![Meowtils GUI](assets/meowtils-gui.png)
 
 ## Information
