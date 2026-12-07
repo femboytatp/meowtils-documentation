@@ -68,7 +68,7 @@ html {
 site-search button[data-open-modal] > span,
 site-search button[data-open-modal] > kbd > kbd {
 	position: relative;
-	top: 1px;
+	top: 1.5px;
 }
 
 .sl-markdown-content a:not(:where(.not-content *)) {
