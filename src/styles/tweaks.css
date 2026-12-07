@@ -65,6 +65,12 @@ html {
 	}
 }
 
+site-search button[data-open-modal] > span,
+site-search button[data-open-modal] > kbd > kbd {
+	position: relative;
+	top: 1px;
+}
+
 .sl-markdown-content a:not(:where(.not-content *)) {
 	color: var(--sl-color-text-accent);
 }

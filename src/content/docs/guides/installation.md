@@ -14,14 +14,6 @@ _The **Auto-Updater** can still be disabled if you want to update manually._
 
 ## Where do you want to install Meowtils?
 
-:::warning
-You can use third-party launchers, such as [Prism Launcher](https://prismlauncher.org/) or [Dawn Client](https://dawn.gg/), as long as their mod loaders or mappings are supported.
-
-Additionally, if you are unable to launch the **Meowtils** jar, you will have to [Install Java](https://www.java.com/en/download/).
-
-**Certain launchers may not work properly even if the loader itself is supported, this is not a bug with Meowtils.**
-:::
-
 - [Vanilla 1.8.9](/guides/installation/#vanilla)
 
 - [Forge 1.8.9](/guides/installation/#forge)
@@ -31,6 +23,14 @@ Additionally, if you are unable to launch the **Meowtils** jar, you will have to
 - [Lunar Client 1.8.9](/guides/installation/#lunar-client)
 
 - [Badlion Client 1.8.9](/guides/installation/#badlion-client)
+
+:::warning
+You can use third-party launchers, such as [Prism Launcher](https://prismlauncher.org/) or [Dawn Client](https://dawn.gg/), as long as their mod loaders or mappings are supported.
+
+Additionally, if you are unable to launch the **Meowtils** jar, you will have to [Install Java](https://www.java.com/en/download/).
+
+**Certain launchers may not work properly even if the loader itself is supported, this is not a bug with Meowtils.**
+:::
 
 ## **Vanilla**
 
