@@ -85,13 +85,13 @@ While using **Oneclient**, there is already a way to add mods through their laun
 
 ### Uninstall:
 
-Remove the **Meowtils** jar from your `mods` folder or delete it in the *Oneclient Launcher** GUI.
+Remove the **Meowtils** jar from your `mods` folder or delete it in the **Oneclient Launcher** GUI.
 
 ## Lunar Client
 
 1. Launch **Meowtils.jar**.
 
-2. Select "Lunar Client 1.8.9", then click the **Install** button.
+2. Select "Lunar Client 1.8.9", then click the **Install** button.   
 _This creates a folder in the same directory with necessary files, do not delete these._
 
 3. Open settings in **Lunar Launcher** (bottom left corner).
@@ -128,7 +128,7 @@ If you are crashing after this, you need to delete the Lunar bake cache.
 
 1. Launch **Meowtils.jar**.
 
-2. Select "Badlion Client 1.8.9", then click the **Install** button. Make sure you completely closed the **Lunar Launcher** before this.
+2. Select "Badlion Client 1.8.9", then click the **Install** button. Make sure you completely closed the **Lunar Launcher** before this.   
 _This creates a folder in the same directory with necessary files, do not delete these._
 
 3. Launch Badlion through the Lunar Launcher, **Meowtils** will be loaded.
