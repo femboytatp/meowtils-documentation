@@ -14,6 +14,14 @@ _The **Auto-Updater** can still be disabled if you want to update manually._
 
 ## Where do you want to install Meowtils?
 
+:::warning
+You can use third-party launchers, such as [Prism Launcher](https://prismlauncher.org/) or [Dawn Client](https://dawn.gg/), as long as their mod loaders or mappings are supported.
+
+Additionally, if you are unable to launch the **Meowtils** jar, you will have to [Install Java](https://www.java.com/en/download/).
+
+**Certain launchers may not work properly even if the loader itself is supported, this is not a bug with Meowtils.**
+:::
+
 - [Vanilla 1.8.9](/guides/installation/#vanilla)
 
 - [Forge 1.8.9](/guides/installation/#forge)
@@ -24,30 +32,22 @@ _The **Auto-Updater** can still be disabled if you want to update manually._
 
 - [Badlion Client 1.8.9](/guides/installation/#badlion-client)
 
-:::warning
-You can use third-party launchers, such as [Prism Launcher](https://prismlauncher.org/) or [Feather Client](https://feathermc.com/), however these may have different installation steps.
-
-Additionally, if you are unable to launch the **Meowtils** jar, you will need to [Install Java](https://www.java.com/en/download/).
-
-**Certain launchers may not work properly even if the loader itself is supported, this is not a bug with Meowtils.**
-:::
-
 ## **Vanilla**
 
 1. Launch **Meowtils.jar**.
 
-2. Select "Vanilla 1.8.9", then click the **Install** button.
+2. Select "Vanilla 1.8.9", then click the **Install** button.   
 _This creates a folder in the same directory with necessary files, do not delete these._
 
 3. In the launcher you use, add the **JVM Argument** that was copied to your clipboard when installing. This will usually be located in their settings.
 
 4. Launch Minecraft, **Meowtils** should now be injected automatically every launch as long as the **JVM Argument** is still in the list.
 
+![Meowtils Installer Vanilla](../assets/vanilla_install.png)
+
 ### Uninstall:
 
 Remove the **JVM Argument** from the list, **Meowtils** will no longer be injected at launch.
-
-![Meowtils Installer Vanilla](../assets/vanilla_install.png)
 
 ## **Forge**
 
@@ -61,11 +61,11 @@ This makes the assumption that you already have Forge installed, if not then you
 
 3. Launch Minecraft, **Meowtils** will be loaded.
 
+![Meowtils Installer Forge](../assets/forge_install.png)
+
 ### Uninstall:
 
 Remove the **Meowtils** jar from your `mods` folder.
-
-![Meowtils Installer Forge](../assets/forge_install.png)
 
 ## **Oneclient**
 
@@ -81,11 +81,11 @@ While using **Oneclient**, there is already a way to add mods through their laun
 
 3. Launch Minecraft, **Meowtils** will be loaded.
 
+![Meowtils Installer Ornithe](../assets/ornithe_install.png)
+
 ### Uninstall:
 
 Remove the **Meowtils** jar from your `mods` folder or delete it in the *Oneclient Launcher** GUI.
-
-![Meowtils Installer Ornithe](../assets/ornithe_install.png)
 
 ## Lunar Client
 
@@ -106,6 +106,8 @@ _This creates a folder in the same directory with necessary files, do not delete
 
     ![Lunar save icon](../assets/save-icon.png)
 
+![Meowtils Installer Lunar](../assets/lunar_install.png)
+
 ### Uninstall:
 
 Remove **JVM Arguments**, go into the Lunar Launcher settings and remove the arguments you added when installing **Meowtils**, or clear all of them.
@@ -122,8 +124,6 @@ If you are crashing after this, you need to delete the Lunar bake cache.
 3. Delete **every folder** in this.
 :::
 
-![Meowtils Installer Lunar](../assets/lunar_install.png)
-
 ## Badlion Client
 
 1. Launch **Meowtils.jar**.
@@ -133,6 +133,8 @@ _This creates a folder in the same directory with necessary files, do not delete
 
 3. Launch Badlion through the Lunar Launcher, **Meowtils** will be loaded.
 
+![Meowtils Installer Badlion](../assets/badlion_install.png)
+
 ### Uninstall:
 
 Launch the **Meowtils.jar**, select Badlion Client and click "Uninstall". Make sure the **Lunar Launcher** is closed.
@@ -140,5 +142,3 @@ Launch the **Meowtils.jar**, select Badlion Client and click "Uninstall". Make s
 :::tip
 You can download **Meowtils** again and run the same steps to uninstall, it doesn't have to be the original jar that you used for installation.
 :::
-
-![Meowtils Installer Badlion](../assets/badlion_install.png)
