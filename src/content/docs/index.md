@@ -2,7 +2,7 @@
 title: "What is Meowtils?"
 ---
 
-**Meowtils** is a Minecraft utility mod with features that are focused towards specific servers and gamemodes, as well as general quality of life enhancements that can be useful anywhere.
+**Meowtils** is an injectable Minecraft utility mod with features that are focused towards specific servers and gamemodes, as well as general quality of life enhancements that can be useful anywhere.
 
 ![Meowtils GUI](assets/meowtils-gui.png)
 
@@ -24,7 +24,7 @@ The only official places to download **Meowtils**:
 | ------ | :-----: | :---: | :-: |
 | **Vanilla 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 | **Forge 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
-| **Ornithe 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
+| **Fabric (Ornithe) 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 | **Lunar Client 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 | **Badlion Client 1.8.9** | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> | <span class="mdi mdi-check-circle yes"></span> |
 
@@ -52,4 +52,6 @@ The only official places to download **Meowtils**:
     A lot of commands for various things, such as quickly joining a game, checking player stats, or shortcuts for longer commands.
 
 - **Extensions**  
-    Like a small mod loaded by **Meowtils**, which lets you add your own features. Could be viewed as a powerful scripting API.
+    Like a mod, except loaded by **Meowtils** at runtime, which allows you to add your own features. Could be viewed as an extremely powerful scripting API.
+
+_And much more.._
