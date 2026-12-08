@@ -50,20 +50,20 @@ Shows **Meowtils** badge icon for yourself, this is only client-side, **NOT** vi
 
 #### Badge colors:
 
-![White](../assets/meowtils_badge_white.png)   
+![White](../../assets/meowtils_badge_white.png)   
 _Only shown for yourself._
 
-![Black](../assets/meowtils_badge_black.png)   
+![Black](../../assets/meowtils_badge_black.png)   
 _Shown for owner._
 
-![Dark Red](../assets/meowtils_badge_dark_red.png)   
+![Dark Red](../../assets/meowtils_badge_dark_red.png)   
 _Shown for developers._
 
-![Dark Aqua](../assets/meowtils_badge_dark_aqua.png)   
+![Dark Aqua](../../assets/meowtils_badge_dark_aqua.png)   
 _Shown for web developers._
 
-![Dark Purple](../assets/meowtils_badge_dark_purple.png)   
+![Dark Purple](../../assets/meowtils_badge_dark_purple.png)   
 _Shown for staff._
 
-![Gold](../assets/meowtils_badge_gold.png)   
+![Gold](../../assets/meowtils_badge_gold.png)   
 _Shown for creators._
