@@ -6,7 +6,7 @@ This guide will briefly go over on how to use **Meowtils** ingame.
 
 ## **GUI**
 
-### GUI Bind
+### Bind
 
 ---
 
@@ -44,6 +44,12 @@ You are able to bind modules to a specified key, if so they will toggle when pre
 
 When a category becomes too long, a scroll bar will appear which allows you to scroll further down by using your mouse scroll wheel, as long as you are still hovering over the selected category.
 
+### Hiding modules
+
+You are able to hide modules from showing up in the GUI, they will still work like they normally would. 
+
+In order to enter the edit mode, hover over the category name & click the icon that appears. Now you can toggle which modules should be visible by simply clicking them. Click the icon again, or close the GUI to exit edit mode.
+
 ## HUD Editor
 
 The HUD Editor allows you to change the position of HUD Elements from modules. To open it, you can find a button in the bottom left corner while the **GUI** is opened, if you click it then the HUD Editor will open.
@@ -56,7 +62,7 @@ Only HUD Elements in currently enabled modules will have a preview displayed.
 
 ## Commands
 
-You may view a list of all commands by doing `/meow`.
+You may view a list of all commands by doing `/meow` or `/meowtils`.
 
 :::tip
 If a command overrides a server command, you can use `/send <command>` to send it directly to the server, skipping client commands entirely.
@@ -64,7 +70,7 @@ If a command overrides a server command, you can use `/send <command>` to send i
 
 ## External files
 
-All files that **Meowtils** create, such as config file or lists will be located in your game directory, in its own **Meowtils** folder. You normally don't have to interact with these unless you want to add custom skins or capes.
+**Meowtils** may create necessary install files for certain clients, there will also be files created in your game directory, containing your configs and other needed files. Normally you won't have to interact with them.
 
 :::tip
 You can open the **Meowtils** folder in-game by doing `/meowfolder`. 

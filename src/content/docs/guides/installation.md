@@ -28,8 +28,6 @@ _The **Auto-Updater** can still be disabled if you want to update manually._
 You can use third-party launchers, such as [Prism Launcher](https://prismlauncher.org/) or [Dawn Client](https://dawn.gg/), as long as their mod loaders or mappings are supported.
 
 Additionally, if you are unable to launch the **Meowtils** jar, you will have to [Install Java](https://www.java.com/en/download/).
-
-**Certain launchers may not work properly even if the loader itself is supported, this is not a bug with Meowtils.**
 :::
 
 ## **Vanilla**
@@ -37,7 +35,7 @@ Additionally, if you are unable to launch the **Meowtils** jar, you will have to
 1. Launch **Meowtils.jar**.
 
 2. Select "Vanilla 1.8.9", then click the **Install** button.   
-_This creates a folder in the same directory with necessary files, do not delete these._
+_This creates a folder in the same directory with necessary files, do not delete them._
 
 3. In the launcher you use, add the **JVM Argument** that was copied to your clipboard when installing. This will usually be located in their settings.
 
@@ -45,7 +43,7 @@ _This creates a folder in the same directory with necessary files, do not delete
 
 ![Meowtils Installer Vanilla](../assets/vanilla_install.png)
 
-### Uninstall:
+### Vanilla Uninstall:
 
 Remove the **JVM Argument** from the list, **Meowtils** will no longer be injected at launch.
 
@@ -55,7 +53,7 @@ Remove the **JVM Argument** from the list, **Meowtils** will no longer be inject
 This makes the assumption that you already have Forge installed, if not then you likely don't need it and should use Vanilla or another supported client instead.
 :::
 
-1. Locate your "mods" folder, this will be located in whatever instance you're attempting to run Minecraft with Forge in, default would be **.minecraft**.
+1. Locate your `mods` folder, this will be located in whatever instance you're attempting to run Minecraft with Forge in, default would be `.minecraft`.
 
 2. Add the **Meowtils** jar to your `mods` folder.
 
@@ -63,19 +61,19 @@ This makes the assumption that you already have Forge installed, if not then you
 
 ![Meowtils Installer Forge](../assets/forge_install.png)
 
-### Uninstall:
+### Forge Uninstall:
 
 Remove the **Meowtils** jar from your `mods` folder.
 
 ## **Oneclient**
 
-_Also known as Fabric or Ornithe._
-
-1. Locate the "mods" folder, it will be located in the instance directory.
+_Their mod loader is called Ornithe, also known as Fabric for legacy versions._
 
 :::tip
-While using **Oneclient**, there is already a way to add mods through their launcher without having to locate and open any folders.
+While using **Oneclient**, there is already a way to add mods through their launcher.
 :::
+
+1. Locate the `mods` folder or the mods section in their launcher.
 
 2. Add the **Meowtils** jar to your mods.
 
@@ -83,16 +81,16 @@ While using **Oneclient**, there is already a way to add mods through their laun
 
 ![Meowtils Installer Ornithe](../assets/ornithe_install.png)
 
-### Uninstall:
+### Oneclient Uninstall:
 
-Remove the **Meowtils** jar from your `mods` folder or delete it in the **Oneclient Launcher** GUI.
+Remove the **Meowtils** jar from your `mods` folder or delete it in the **Oneclient Launcher**.
 
 ## Lunar Client
 
 1. Launch **Meowtils.jar**.
 
 2. Select "Lunar Client 1.8.9", then click the **Install** button.   
-_This creates a folder in the same directory with necessary files, do not delete these._
+_This creates a folder in the same directory with necessary files, do not delete them._
 
 3. Open settings in **Lunar Launcher** (bottom left corner).
 
@@ -108,12 +106,12 @@ _This creates a folder in the same directory with necessary files, do not delete
 
 ![Meowtils Installer Lunar](../assets/lunar_install.png)
 
-### Uninstall:
+### Lunar Uninstall:
 
 Remove **JVM Arguments**, go into the Lunar Launcher settings and remove the arguments you added when installing **Meowtils**, or clear all of them.
 
 :::failure
-If you are crashing after this, you need to delete the Lunar bake cache.
+If you are crashing after this, you need to delete the Lunar bake cache manually. This should not be needed on version **2.1.0** and above.
 
 **Steps:**
 
@@ -121,7 +119,7 @@ If you are crashing after this, you need to delete the Lunar bake cache.
 
 2. Go to `offline` → `multiver` → `cache`.
 
-3. Delete **every folder** in this.
+3. Delete **every folder** in the cache folder.
 :::
 
 ## Badlion Client
@@ -129,15 +127,15 @@ If you are crashing after this, you need to delete the Lunar bake cache.
 1. Launch **Meowtils.jar**.
 
 2. Select "Badlion Client 1.8.9", then click the **Install** button. Make sure you completely closed the **Lunar Launcher** before this.   
-_This creates a folder in the same directory with necessary files, do not delete these._
+_This creates a folder in the same directory with necessary files, do not delete them._
 
 3. Launch Badlion through the Lunar Launcher, **Meowtils** will be loaded.
 
 ![Meowtils Installer Badlion](../assets/badlion_install.png)
 
-### Uninstall:
+### Badlion Uninstall:
 
-Launch the **Meowtils.jar**, select Badlion Client and click "Uninstall". Make sure the **Lunar Launcher** is closed.
+Launch the **Meowtils.jar**, select "Badlion Client 1.8.9" and click **Uninstall** (located under the Install button). Make sure the **Lunar Launcher** is closed.
 
 :::tip
 You can download **Meowtils** again and run the same steps to uninstall, it doesn't have to be the original jar that you used for installation.

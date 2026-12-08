@@ -20,14 +20,14 @@ You are in complete control of what modules and settings you use, as well as whi
 
 **You are able to restrict modules to comply with server rules, this can be changed in the [GUI Module](/modules/meowtils/gui/).**
 
-Restricting modules is done by you, and can be changed by you at any time. While modules are restricted they will be disabled and hidden from the GUI.
+Restricting modules is done by you. While modules are restricted they will be disabled and hidden from the GUI.
 
 Every module has a [Risk Label](/guides/server-safety/#risk-labels) that determines how safe it is.
 
 ## Risk Labels
 
 :::success[Legit]
-Legit modules are not considered to be unfair as they provide no real advantage, or because similar features already exist in popular legit modifications such as Lunar Client, they are considered **no-risk** modules.
+Legit modules are not considered to be unfair as they provide no real advantage, or because similar features already exist in popular legit modifications, they are considered **no-risk** modules.
 :::
 
 :::abstract[Safe]
@@ -44,7 +44,7 @@ These features are always enabled, but they do **not** provide any unfair advant
 
 ### Commands
 
-There are many different commands, you may view all by doing `/meow`.
+There are many different commands, you may view all by doing `/meow` or `/meowtils`.
 
 :::info
 Commands do not provide an unfair advantage.
