@@ -20,11 +20,11 @@ Made for Hypixel, which ignores players based on UUID version. May not work reli
 
 ### Universal
 
-Ignores players that do not show up in tablist long enough, which should work on most servers.
+Ignores players that do not show up in the tablist long enough, which should work on most servers.
 
 ### Dynamic
 
-Changes between Hypixel & Universal modes depending on which server you're currently on.
+Changes between `Hypixel` & `Universal` modes depending on which server you're currently playing on.
 
 ### None
 

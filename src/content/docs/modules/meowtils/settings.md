@@ -18,18 +18,18 @@ More about **Auto-Updater** [**HERE**](/other/auto-updates/).
 
 ### Smooth font
 
-Use smooth font for HUD elements and modules that render text in your world. If disabled the normal Minecraft font will be used instead.
+Uses smooth font for HUD elements and modules that render text in your world. If disabled the normal Minecraft font will be used instead.
 
 :::info
-The GUI will always use smooth font regardless of this.
+The GUI will always use smooth font regardless of this setting.
 :::
 
 ### Copy chat
 
-Lets you copy chat messages by hovering over them and right clicking.
+Allows you to copy chat messages by hovering over them and right clicking.
 
 :::bug[Important]
-Certain chat mods as well as Lunar Client may break this, which in that case you should use the copy chat feature provided by those mods instead.
+Certain chat mods or clients may break this, which in that case you should use the copy chat feature provided by those modifications instead.
 :::
 
 ## Prefix
@@ -38,7 +38,7 @@ Settings to customize the prefix shown in chat messages.
 
 **Modes:** _Default, Myau, Fire, Nebula, Air, Custom, Short_
 
-Lets you customize the prefix for chat messages.
+Allows you to customize the prefix shown for **Meowtils** related chat messages.
 
 :::tip
 Use the `/theme` command to pick colors for Custom & Short themes.
@@ -54,7 +54,7 @@ Replaces the brackets and colon with an arrow instead, between the prefix and me
 
 ### Preview
 
-Sends a message in chat to preview currently selected prefix theme.
+Sends a message in chat so you can view how the prefix currently looks.
 
 ## Notifications
 
@@ -64,7 +64,7 @@ Change what notifications should be sent, and how to display them.
 
 #### Notification
 
-Prefers sending a toast notification in the bottom right corner, this may not include all notifications, certain things may still send chat messages instead.
+Prefers sending a toast notification in the bottom right corner. This may not include all notifications, certain things will still send chat messages.
 
 #### Chat
 
@@ -72,7 +72,7 @@ Sends notifications as chat messages.
 
 #### Both
 
-Sends both a toast notification and chat message for notifications.
+Sends both a toast notification if available as well as a chat message.
 
 ### Module toggled
 
@@ -98,17 +98,17 @@ If you want to ignore potential mod conflicts you can safely disable this.
 
 Warns you if you have a challenge active while queuing in Bedwars.
 
-### Ping sound
-
-Adds a sound to challenge warning.
-
 ### Shout cooldown
 
-Tells you when your `/shout` cooldown has ended in Bedwars.
+Tells you when your shout cooldown has ended in Bedwars.
+
+:::info
+This only applies to the custom `/sh` shortcut command.
+:::
 
 ### Blacklisted warning
 
-Warns you if a player thats in the blacklist appears in your world.
+Warns you if a player thats in your blacklist is seen in your world.
 
 ### Show banned player
 

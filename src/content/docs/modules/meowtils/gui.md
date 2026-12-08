@@ -6,7 +6,7 @@ title: "GUI"
 
 ---
 
-## Color
+## GUI Color
 
 Adjusts the color theme that the GUI uses.
 
@@ -16,23 +16,19 @@ Adjust how fast you can scroll in the GUI when a category is too long.
 
 ## GUI Scale
 
-**Modes:** _Tiny, Small, Normal, Large, Huge_
+**Modes:** _Tiny, Small, Normal, Large, Huge, Auto_
 
-Changes the scale for GUI, which may be necessary depending on monitor resolution.
-
-:::bug
-Depending on resolution and GUI scale, there could be visual artifacts.
-:::
+Changes the scale for GUI, which may be necessary depending on monitor resolution. **Auto** mode will attempt to adjust it automatically depending on resolution.
 
 ## Features
-
-This lets you restrict which modules you're able to use, in case you want to prevent usage of potentially unfair or unsafe modules.
-
-You can read about risk labels [**HERE**](/guides/server-safety/).
 
 :::info
 We make no attempts at forcefully restricting features, this is fully up to you, and you're able to change mode at any time.
 :::
+
+This lets you restrict which modules you're able to use, in-case you want to prevent usage of potentially unfair or unsafe modules.
+
+You can read more about risk labels [**HERE**](/guides/server-safety/).
 
 ### Unrestricted
 
@@ -40,7 +36,7 @@ Lets you use all modules.
 
 ### Safe
 
-Restricts modules that can be detected by anticheats, without restricting safe client-side modules such as visuals.
+Restricts modules that can be detected by anticheats, without restricting safe client-side modules such as visuals even if they may be disallowed by server rules.
 
 ### Legit
 
