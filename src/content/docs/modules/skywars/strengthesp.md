@@ -4,7 +4,7 @@ tags:
   - safe
 ---
 
-#### Shows an ESP on players that currently have the strength effect.
+#### Shows an ESP on players that currently have the strength effect, and clearly displays when you currently have strength.
 
 ---
 
@@ -28,4 +28,12 @@ Fills the entire ESP box rather than just having an outline.
 
 ## Fade out
 
-Smoothly fades out as time passes, until they no longer have strength.
+Smoothly fades out as time passes, until they or you no longer have strength depending on settings.
+
+## Effect timer
+
+Shows a timer bar under your crosshair until your own strength effect runs out.
+
+## Effect vignette
+
+Shows a red vignette around your screen until your own strength effect runs out, will fade out smoothly if you also use the "Fade out" option.

@@ -10,24 +10,24 @@ tags:
 
 ## Text color
 
-The color of the damage text.
+The color of the damage tag.
 
 ## Scale
 
-Size of the text.
+Size of the tags.
 
 ## Expire
 
-The time text should stay after hitting someone.
+The time tags should stay after hitting someone.
 
 ## Dynamic color
 
-Changes text color based on amount of damage dealt.
+Changes tag color based on the amount of damage you dealt.
 
 ## Fade out
 
-Smoothly fades out the text after hitting someone, until it reaches the expire time.
+Smoothly fades out the tags after hitting someone, until it reaches the selected expire time.
 
 ## Show suffix
 
-Will show a heart at the end of the damage text.
+Will show a heart at the end of the damage tag.

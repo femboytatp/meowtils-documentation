@@ -4,6 +4,6 @@ tags:
   - safe
 ---
 
-#### Lets your third person camera "clip through" blocks.
+#### Lets your third person camera clip through blocks.
 
 ---

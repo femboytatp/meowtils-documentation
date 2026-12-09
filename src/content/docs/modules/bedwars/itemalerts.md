@@ -20,7 +20,7 @@ Sends alert as a toast notification.
 
 ### All
 
-Sends chat message & sends toast notification.
+Sends chat message and toast notification.
 
 ## Ping sound
 
@@ -49,7 +49,7 @@ Only plays a sound for important alerts.
 
 ### None
 
-Plays no sound.
+Plays no sound for alerts.
 
 ## Distance
 
@@ -77,7 +77,7 @@ Shows no distance.
 
 ## Cooldown
 
-Adjusts the cooldown for alerts per player.
+Adjusts the cooldown for alerts per player and item.
 
 ## Items
 

@@ -12,7 +12,7 @@ tags:
 
 ### Both
 
-Shows both resource HUD and chat messages for resource changes.
+Shows both resource HUD and chat messages for resource changes and currently stored resources + amounts.
 
 ### HUD
 
@@ -39,7 +39,7 @@ Only plays a sound for important resource changes.
 
 ### None
 
-Plays no sound.
+Plays no sound for resource changes.
 
 ## Scale
 
@@ -47,14 +47,14 @@ Changes the size of HUD element.
 
 ## Stack messages
 
-Stacks messages by removing old chat messages and sending a new one instead.
+Stacks messages by removing old chat message and sending a new one instead for any resource alert.
 
 ## Hide default message
 
-Hides the default pickup messages for resources.
+Hides the default resource change messages, this includes regular pickup messages as well as punch-to-deposit ones.
 
 :::example
-Normally Hypixel shows a message such as "+3 Iron" after killing someone, this removes it as we already display all changes in chat.
+Normally Hypixel shows a message such as "+3 Iron" after picking it up, or what you deposited into your ender chest when punching it. This hides both of those messages as we already display them in another way.
 :::
 
 ## Include enderchest

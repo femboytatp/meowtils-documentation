@@ -8,7 +8,7 @@ tags:
 
 ---
 
-## Color
+## Text color
 
 Change color for the HUD element.
 

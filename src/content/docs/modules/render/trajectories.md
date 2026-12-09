@@ -1,12 +1,8 @@
 ---
 title: "Trajectories"
----
-
---- 
 tags:
   - Legit
 ---
-
 
 #### Shows the trajectory for projectiles you can throw.
 

@@ -4,7 +4,7 @@ tags:
   - legit
 ---
 
-#### Displays important active potion effects on HUD.
+#### Displays important active potion effects as a HUD element.
 
 ---
 
@@ -17,6 +17,17 @@ Shows the full potion name.
 ### Short
 
 Shows a short version of the potion name.
+
+**Applies to:**
+
+- Invisibility → Inv
+- Jump Boost → Jmp
+- Speed → Spd
+- Regeneration → Reg
+- Strength → Str
+- Fire Resistance → Fire
+- Haste → Hst
+- Mining Fatigue → Mine
 
 ### None
 
@@ -46,7 +57,7 @@ The time left for a potion effect at which it should alert you in chat that it i
 
 ## Expire sound
 
-Plays a sound for alert.
+Plays a sound for alert when running out of an effect.
 
 ## Hide infinite effects
 
@@ -64,4 +75,3 @@ Select which potion effects to display.
 - Fire Resistance
 - Haste
 - Mining Fatigue
-

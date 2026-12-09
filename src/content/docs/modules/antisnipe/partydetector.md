@@ -4,7 +4,7 @@ tags:
   - legit
 ---
 
-#### Detects if a party joins your lobby by checking how many players joins your lobby within a short amount of time.
+#### Detects when a party joins your lobby.
 
 ---
 

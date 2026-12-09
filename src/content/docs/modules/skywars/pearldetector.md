@@ -8,7 +8,7 @@ tags:
 
 ---
 
-## Color
+## Text color
 
 Change the color of HUD element, for your own timer.
 
@@ -50,7 +50,7 @@ Alerts in chat if someone throws a pearl, if that pearl type is selected.
 
 ## Pearls
 
-The type of pearl this should alert for.
+The type of pearls to include for thrown pearl alerts.
 
 - Ender Pearl
 - Corrupt Pearl

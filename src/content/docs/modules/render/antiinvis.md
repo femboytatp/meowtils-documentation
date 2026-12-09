@@ -13,5 +13,5 @@ tags:
 Change how transparent invisible players are. 
 
 :::note{icon="pencil"}
-100% will treat them as not invisible.
+100% will treat them as fully visible.
 :::

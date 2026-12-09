@@ -20,7 +20,7 @@ Sends alert as a toast notification.
 
 ### All
 
-Sends chat message & sends toast notification.
+Sends chat message and toast notification.
 
 ## Max distance
 
@@ -34,7 +34,7 @@ Plays a sound for alerts.
 
 ## Show distance
 
-Shows the distance to them in the alert.
+Shows the distance between you and the player this alerted for in the alert message.
 
 ## Items
 

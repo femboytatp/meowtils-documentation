@@ -21,14 +21,14 @@ Highlights background of items that you can buy based on the resources you curre
 Replaces your clicks with middle clicks. This prevents the clientside pick-up animation for items and allows you to purchase items faster since you no longer hold items, makes more of a difference when your latency is higher.
 
 :::success[Legit]
-This is normal client behaviour and is not disallowed on Hypixel. It is already used by a lot of mainstream Skyblock mods.
+This is normal client behaviour and is not disallowed on Hypixel.
 :::
 
 ## Prevent duplicate
 
-Cancels your clicks if you attempt to buy an item you already have in your inventory.
+Cancels your clicks if you attempt to buy an item you already have in your inventory if redundant.
 
 **Applies to:**
 
-- Swords
+- Swords (equal tier or worse)
 - Knockback Stick

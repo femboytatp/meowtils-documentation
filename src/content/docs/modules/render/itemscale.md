@@ -14,20 +14,15 @@ Changes the scale of dropped items.
 
 ## Important only
 
-Only changes scale for important items.
+Only changes scale for included items.
+
+## Include
+
+This determines which items are important, and should therefore be included when using the "Important only" option.
+
+### Include Gear
 
 **Applies to:**
-
-Resources:
-
-- Iron Ingot
-- Gold Ingot
-- Diamond
-- Emerald
-- Golden Apple
-- Potions
-
-Gear:
 
 - Swords
 - Pickaxes
@@ -36,10 +31,19 @@ Gear:
 - Hoes
 - Armor
 
-Heads:
+### Include Resources
+
+**Applies to:**
+
+- Iron Ingot
+- Gold Ingot
+- Diamond
+- Emerald
+- Golden Apple
+- Potions
+
+### Include Heads
+
+**Applies to:**
 
 - Player Heads
-
-## Include
-
-Pick which type of items should be considered important.

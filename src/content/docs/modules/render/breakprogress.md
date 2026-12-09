@@ -12,23 +12,23 @@ tags:
 
 ### Percentage
 
-Shows your current break progress, 100% would be fully broken block.
+Counts up in percentage until the block breaks, at 100% the block will break.
 
 ### Time
 
-Counts down until block is broken.
+Counts down in seconds until the block will break.
 
 ## Text color
 
-The color of the break progress text.
+The color of the progress text.
 
 ## Text opacity
 
-The opacity of the text.
+The opacity of the progress text.
 
 ## Scale
 
-The size of the break progress text.
+The size of the progress text.
 
 ## Dynamic color
 

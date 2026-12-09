@@ -25,7 +25,7 @@ Sends alert as a toast notification.
 
 ### All
 
-Sends chat message & sends toast notification.
+Sends chat message and toast notification.
 
 ## Ping sound
 

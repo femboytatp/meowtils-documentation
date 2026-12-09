@@ -18,16 +18,13 @@ Changes size of the HUD.
 
 ## Short names
 
-Shortens the names of the upgrade name.
+Shortens the names of the upgrade.
 
 **Applies to:**
 
 - Sharpness → Sharp
-
 - Protection → Prot
-
 - Feather Falling → Feather
-
 - Heal Pool → Heal
 
 ## Show Sharpness

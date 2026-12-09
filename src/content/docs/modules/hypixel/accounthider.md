@@ -18,7 +18,7 @@ Replaces your account name with the text you set.
 
 ### Enabled
 
-If it should replace names.
+If it should replace your name.
 
 ### Name
 
@@ -27,14 +27,12 @@ The name it should be replaced with, supports color codes.
 You can also use the `/customname <name>` command.
 
 :::tip
-You can check all existing color codes and their respective color with `/meowcolor`.
+You can check all existing color codes and their respective color with the `/meowcolor` command.
 :::
 
 ## Custom skin
 
-Replaces your account skin with the skin you have set, loaded from the skins in your folder.
-
-`/skinfolder`
+Replaces your account skin with the skin you have set, this has to match a skin that exists in your skin folder.
 
 ### Enabled
 
@@ -57,3 +55,7 @@ The file name of the skin you want to use, this assumes you already have a skin 
 ### Skin folder
 
 Opens the skin folder when clicked.
+
+:::tip
+You can also open the folder with `/skinfolder`.
+:::

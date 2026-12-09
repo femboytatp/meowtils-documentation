@@ -30,10 +30,10 @@ If this is set to **40** and an enemy player is 40 or less blocks away from your
 
 ## Ping sound
 
-Plays a cat sound each alert.
+Plays a meow sound each alert.
 
 ## Show HUD
 
-Displays HUD text showing if you currently have a bed and how far away it is.
+Displays HUD text that shows if you currently have a bed and how far away it is.
 
 <span style="color: #aa0000">⚠</span> = Bed is out of render distance.

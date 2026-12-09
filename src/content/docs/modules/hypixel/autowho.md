@@ -10,4 +10,4 @@ tags:
 
 ## Hide message
 
-Hides the feedback message that is shown in chat after running /who.
+Hides the feedback message that is shown in chat after running `/who`.
