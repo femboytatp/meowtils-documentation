@@ -18,8 +18,6 @@ Each time you join a world for the first time the update checker will run, this 
 
 If your current version is older, it will download the new jar. When you close your game the old jar will get replaced by the new one, to apply the new update next time you launch.
 
-This also downloads the [MeowtilsAutoUpdate.jar](https://github.com/femboytatp/meowtils-auto-update), which is what applies the update after your game closes. This will only be downloaded if you are missing it, not each update.
-
 ### When disabled:
 
 This will just alert you in chat if you use an outdated version, and provide a link if you want to go download it manually.

@@ -107,7 +107,6 @@ export default defineConfig({
 				items: [
 					{ label: 'Introduction', slug: 'extensions/introduction' },
 					{ label: 'How To Setup', slug: 'extensions/setup' },
-					{ label: 'Limitations', slug: 'extensions/limitations' },
 					{ label: 'Entrypoint', slug: 'extensions/entrypoint' },
 					{
 						label: 'Events',

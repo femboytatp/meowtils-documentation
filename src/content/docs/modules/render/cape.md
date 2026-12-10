@@ -16,7 +16,7 @@ You can render animated capes by adding a `.gif` cape file instead of a png. Thi
 
 **Modes:** _2011, 2012, 2013, 2015, 2016, Experience, Founder, Cobalt, Astolfo, Moon, Myau, Raven, Custom_
 
-::info
+:::info
 **Render custom cape:**
 
 1. Open the cape folder and add your cape file (`.png` or `.gif`).

@@ -8,7 +8,7 @@ tags:
 
 ---
 
-## Shown own nametag
+## Show own nametag
 
 Renders your own nametag above your player.
 
