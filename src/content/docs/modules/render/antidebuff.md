@@ -7,7 +7,7 @@ tags:
 #### Disables negative visual effects.
 
 :::note{icon="pencil"}
-This is only visual and does not change any gameplay mechanics.
+This does not change any gameplay mechanics.
 :::
 
 ---
@@ -34,7 +34,7 @@ This removes projectiles close to your camera within a `2 block` radius.
 - Experience Bottles
 - Fishing Hooks
 
-:::note
+:::note{icon="pencil"}
 This applies to **ALL** projectile sources, not just your own.
 :::
 
