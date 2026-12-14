@@ -22,6 +22,10 @@ Automatically lock any hotbar slots that has a sword.
 
 Shows a red slot background for slots that are locked.
 
+## Double drop confirm
+
+Requires you to press drop key again within `1 second` in order to drop held item.
+
 ## Slots
 
 Select which slots should be locked, only applies when using manual mode.

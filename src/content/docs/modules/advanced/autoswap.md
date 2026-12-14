@@ -4,7 +4,7 @@ tags:
   - blatant
 ---
 
-#### Automatically swaps items when about to run out.
+#### Automatically swap slots during certain events..
 
 :::warning
 This automatically swaps slots for you, which might be detected on advanced anticheats.
@@ -12,11 +12,19 @@ This automatically swaps slots for you, which might be detected on advanced anti
 
 ---
 
-## Items
+## Delay
 
-This will swap to the same item you last held, but if that no longer exists it will fall back to a whitelist that is shown below.
+The delay in `ms` between slot swaps.
 
-**Applies to:**
+:::note{icon="pencil"}
+If you manually swap before this, **AutoSwap** will cancel its own actions.
+:::
+
+## On Depleted
+
+This will swap to the same item you last held, but if that no longer exists it will fall-back to a whitelist of similar items.
+
+**Similar item whitelist:**
 
 ### Blocks
 
@@ -51,10 +59,6 @@ This will swap to the same item you last held, but if that no longer exists it w
 
 - Swords
 
-#### Swap on attack
-
-Swaps to first available sword if you attack a player.
-
 ### Tools
 
 - Fishing Rod
@@ -63,3 +67,37 @@ Swaps to first available sword if you attack a player.
 - Shovel
 - Hoe
 - Flint and Steel
+
+## On Attack
+
+Swaps to selected item when attacking an entity.
+
+### Priority
+
+#### Sword
+
+Always swaps to highest damage sword if you have one, while **Allow Swords** is enabled.
+
+#### Knockback
+
+Always swaps to the item with the highest knockback enchantment if you have one, while **Allow Knockback Items** is enabled.
+
+#### Void
+
+Dynamically swaps between items depending on if you are currently facing void or not. If you are facing void, this will swap to highest knockback item, otherwise it will swap to highest damage sword.
+
+### Void distance
+
+The distance from an edge you need to be for this to swap to a knockback item, otherwise it will fall back to using highest damage sword.
+
+:::info
+This only applies to the **Void** priority mode.
+:::
+
+### Allow Swords
+
+Allows swapping to the sword with the highest damage, that is currently in your hotbar.
+
+### Allow Knockback Items
+
+Allows swapping to the item with the highest knockback enchant level, that is currently in your hotbar.

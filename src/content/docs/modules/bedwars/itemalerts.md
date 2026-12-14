@@ -42,7 +42,8 @@ Only plays a sound for important alerts.
 - Iron Golem
 - Bedbug
 - Diamond Pickaxe
-- Enchanted Bow
+- Power Bow
+- Punch Bow
 - Milk
 - Ender Pearl
 - Charlie the Unicorn
@@ -69,6 +70,7 @@ Only shows distance to player for important items.
 - Fireball
 - Bridge Egg
 - Ender Pearl
+- Punch Bow
 - Charlie the Unicorn
 
 ### None
