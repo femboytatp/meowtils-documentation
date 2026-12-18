@@ -9,6 +9,9 @@ import { asides } from './src/asides.mjs';
 
 export default defineConfig({
 	site: 'https://docs.meowtils.dev',
+	redirects: {
+		'/guides/installation': '/installation',
+	},
 	markdown: { processor: unified() },
 	integrations: [
 		starlight({
@@ -51,11 +54,12 @@ export default defineConfig({
 			],
 			sidebar: [
 			{ label: 'Introduction', link: '/' },
+			{ label: 'Installation', link: 'installation' },
+			{ label: 'Changelog', link: 'changelog' },
 			{
 				label: 'Guides',
 				collapsed: true,
 				items: [
-					{ label: 'Installation', slug: 'guides/installation' },
 					{ label: 'Basic Usage', slug: 'guides/basic-usage' },
 					{ label: 'Server Safety', slug: 'guides/server-safety' },
 				],
@@ -220,7 +224,6 @@ export default defineConfig({
 				collapsed: true,
 				items: [
 					{ label: 'Overview', slug: 'support' },
-					{ label: 'Changelog', slug: 'support/changelog' },
 					{ label: 'Safety', slug: 'support/safety' },
 					{ label: 'Request Help', slug: 'support/request-help' },
 					{ label: 'Report Bug', slug: 'support/report-bug' },
