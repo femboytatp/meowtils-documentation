@@ -2,124 +2,137 @@
 title: "Changelog"
 ---
 
-## Version 2.1.0
+## **Version 2.1.0**
+_Nov 16 2026_
 
 :::note{icon="pencil"}
 If you use Lunar Client, you will need to run the installation steps again.
 :::
 
-- Added Badlion Client support.
-_Install it through the installer._
+### Added
 
-- Added Ornithe (Oneclient) support.
-_Add Meowtils.jar to the mods folder - like any other mod._
+- Added Badlion Client support.   
+  _Install it through the installer._
 
-- Added Vanilla support.
-_Install it through the installer._
+- Added Ornithe (Oneclient) support.   
+  _Add Meowtils.jar to the mods folder - like any other mod._
 
-- Added toggle sound option to Settings module.
+- Added Vanilla support.   
+  _Install it through the installer._
 
-- Added Trajectories module.
+- Added runtime hook support for extensions.   
+  _This allows you to retransform classes & apply  hooks at runtime, essentially providing the functionality of Mixins but at runtime._
 
-- Added "Use team color" option to Denicker.
+- Added toggle sound option to **Settings** module.
 
-- Fixed AutoChest not working properly for ender chest on Hypixel.
+- Added **Trajectories** module.
 
-- Fixed SniperWarning error.
+- Added "Use team color" option to **Denicker**.
 
-- Added AutoBlacklist options for SniperWarning.
+- Added **AutoBlacklist** options for **SniperWarning**.
 
-- Added on-screen/incoming projectiles for Indicators.
+- Added on-screen/incoming projectiles for **Indicators**.
 
-- Added toggle to disable hiding locraw messages in Requeue module.
+- Added toggle to disable hiding locraw messages in **Requeue** module.
 
-- Added FlagDetector module.
+- Added **FlagDetector** module.
 
-- Fixed ItemAlerts alerting for bows even when bows were disabled.
+- Added fade out option to **BlockCount** module.
 
-- Fixed visual glitches in certain menus on Lunar Client while using Anti-Invis module.
+- Added suffix option to **BlockCount** module.
 
-- Added missing scale slider to PingHUD module.
+- Added HUD option to **PartyDetector** module.
 
-- Made it so you can bind most keys (including mouse ones!).
-_Previously you were unable to bind certain keys, especially mouse ones, to modules/etc. This should now be fixed._
+- Added **Tweaks** module.   
+  _This module may have a few issues depending on mods/environment._
+    -Show own nametag
+    -Fix nametag rotation (relevant on vanilla/forge with no mods)
+    -Disable dynamic FOV (disable if you use Optifine zoom, this is broken ATM)
+    -No hurt cam
 
-- Fixed Urchin not showing properly.
-
-- Moved all API keys to Settings module.
-_When you add a **Hypixel** or **Coral** API key, add them in the **Settings** module._
-
-- Added fade out option to BlockCount module.
-
-- Added suffix option to BlockCount module.
-
-- Added HUD option to PartyDetector module.
-
-- Added Tweaks module (_This module may have a few issues depending on mods/environment._).
--Show own nametag
--Fix nametag rotation (relevant on vanilla/forge with no mods)
--Disable dynamic FOV (disable if you use Optifine zoom, this is broken ATM)
--No hurt cam
-
-- Fixed ActionSounds triggering when using fake autoblock.
-_This should only play the sound when you blocked a real hit, not while visually blocking your sword. Report it as a bug if it plays the sound when it shouldn't._
-
-- Improved PartyDetector alert messages.
-
-- Added arrow option to prefix (replaces brackets).
-
-- Visually improved smooth font.
+- Added arrow option to Meowtils prefix (replaces brackets).
 
 - Added GUI note component.
 
-- Added more icons to Notifications.
-
-- Fixed AutoBlacklist not working for snipers.
-
-- Fixed proxy warning alerts even while conflict warning notifications were disabled.
-
-- Improved scrolling (it now scrolls within the frame itself, and no longer uses the temporary system that just shifted the frame upwards).
-
-- Improved GUI on odd scales a bit more, it should no longer leave as many artifacts. 
-**NOTE: Report any visual issues you have**
-
-- Re-organized modules in the Meowtils category.
-
-- Removed Notifications module & moved the options to Settings module (this will reset your previous settings related to Notifications).
-
-- Fixed Extension reloading causing certain config issues.
+- Added more icons to notifications.
 
 - Added **Config** module, you can now change between different Meowtils configs.
 
-- Fixed opacity not being accurate for certain things in modules.
-
 - Added **HitBoxes** module.
 
-- Added Meowtils badge icons.
-_This displays nametag icons for Meowtils staff, you can enable "Badge for self" which displays it for you as well, but this is visual only and not displayed to anyone else._
+- Added Meowtils badge icons.   
+  _This displays nametag icons for Meowtils staff, you can enable "Badge for self" which displays it for you as well, but this is visual only and not displayed to anyone else._
 
-- Added new Installer.
+- Added new installer.
 
-- Added sword animation modes to **Animations** module.
-_If you are using **Lunar Client**, disable sword option in their animations mod. For Badlion client keep their animations mod enabled. Other animation mods are untested - please test before reporting issues._
+- Added sword animation modes to **Animations** module.   
+  _If you are using **Lunar Client**, disable sword option in their animations mod. For Badlion client keep their animations mod enabled. Other animation mods are untested - please test before reporting issues._
 
-- Added runtime hook support for extensions.
-_This allows you to retransform classes & apply  hooks at runtime, essentially providing the functionality of Mixins but at runtime._
+### Changed
 
-- Fixed duplicate check in ShopHelper module not working properly.
+- Moved all API keys to **Settings** module.   
+  _When you add a **Hypixel** or **Coral** API key, add them in the **Settings** module._
 
-- Made dump key in AutoChest exclude items that cannot be deposited into enderchest.
+- Improved **PartyDetector** alert messages.
 
-- Added modes to AutoChest; Auto will act like before, On key will not activate when opening a chest, On scroll will deposit/take when scrolling.
--Auto: Acts as old AutoChest
--On key: Doesn't activate unless you click the bound keys for deposit/take
--On scroll: Deposit/take depending on scroll-wheel direction
+- Visually improved smooth font.
 
-- Removed Urchin cache file requirement.
+- Improved scrolling.   
+  _It now scrolls within the frame itself, and no longer uses the temporary system that just shifted the frame upwards._
+
+- Improved GUI on odd scales a bit more, it should no longer leave as many artifacts.
+  **NOTE: Report any visual issues you have!**
+
+- Re-organized modules in the Meowtils category.
+
+- Made dump key in **AutoChest** exclude items that cannot be deposited into enderchest.
+
+### Fixed
+
+- Fixed **AutoChest** not working properly for ender chest on Hypixel.
+
+- Fixed **SniperWarning** error.
+
+- Fixed **ItemAlerts** alerting for bows even when bows were disabled.
+
+- Fixed visual glitches in certain menus on Lunar Client while using **Anti-Invis** module.
+
+- Fixed **PingHUD** having a missing scale slider.
+
+- Made it so you can bind most keys (including mouse ones!).   
+  _Previously you were unable to bind certain keys, especially mouse ones, to modules/etc. This should now be fixed._
+
+- Fixed Urchin not showing properly.
+
+- Fixed **ActionSounds** triggering when using fake autoblock.   
+  _This should only play the sound when you blocked a real hit, not while visually blocking your sword. Report it as a bug if it plays the sound when it shouldn't._
+
+- Fixed **AutoBlacklist** not working for snipers.
+
+- Fixed proxy warning alerts even while conflict warning notifications were disabled.
+
+- Fixed extension reloading causing certain config issues.
+
+- Fixed opacity not being accurate in some modules.
+
+- Fixed duplicate check in **ShopHelper** module not working properly.
+
+- Added modes to **AutoChest**.   
+    -Auto: Acts as old AutoChest
+    -On key: Doesn't activate unless you click the bound keys for deposit/take
+    -On scroll: Deposit/take depending on scroll-wheel direction
 
 - Bug fixes.
 
-## Version 2.0.1
+### Removed
+
+- Removed **Notifications** module & moved the options to the **Settings** module.
+  _This will reset your previous settings related to notifications._
+
+- Removed Urchin cache file.
+
+## **Version 2.0.1**
+_Jun 28 2026_
 
 ### Added
 
@@ -145,7 +158,7 @@ _This allows you to retransform classes & apply  hooks at runtime, essentially p
 
 - Potentially fixed crash with "ItemPhysic Lite" mod.
 
-## Version 2.0.0
+## **Version 2.0.0**
 _Jun 25 2026_
 
 :::note{icon="pencil"}
