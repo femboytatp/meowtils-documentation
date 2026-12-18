@@ -54,8 +54,8 @@ export default defineConfig({
 			],
 			sidebar: [
 			{ label: 'Introduction', link: '/' },
-			{ label: 'Installation', link: 'installation' },
-			{ label: 'Changelog', link: 'changelog' },
+			{ label: 'Installation', slug: 'installation' },
+			{ label: 'Changelog', slug: 'changelog' },
 			{
 				label: 'Guides',
 				collapsed: true,

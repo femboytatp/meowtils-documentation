@@ -14,15 +14,15 @@ _The **Auto-Updater** can still be disabled if you want to update manually._
 
 ## Where do you want to install Meowtils?
 
-- [Vanilla 1.8.9](/guides/installation/#vanilla)
+- [Vanilla 1.8.9](/installation/#vanilla)
 
-- [Forge 1.8.9](/guides/installation/#forge)
+- [Forge 1.8.9](/installation/#forge)
 
-- [Oneclient 1.8.9](/guides/installation/#oneclient)
+- [Oneclient 1.8.9](/installation/#oneclient)
 
-- [Lunar Client 1.8.9](/guides/installation/#lunar-client)
+- [Lunar Client 1.8.9](/installation/#lunar-client)
 
-- [Badlion Client 1.8.9](/guides/installation/#badlion-client)
+- [Badlion Client 1.8.9](/installation/#badlion-client)
 
 :::warning
 You can use third-party launchers, such as [Prism Launcher](https://prismlauncher.org/) or [Dawn Client](https://dawn.gg/), as long as their mod loaders or mappings are supported.
@@ -41,7 +41,7 @@ _This creates a folder in the same directory with necessary files, do not delete
 
 4. Launch Minecraft, **Meowtils** should now be injected automatically every launch as long as the **JVM Argument** is still in the list.
 
-![Meowtils Installer Vanilla](../assets/vanilla_install.png)
+![Meowtils Installer Vanilla](./assets/vanilla_install.png)
 
 ### Vanilla Uninstall:
 
@@ -59,7 +59,7 @@ This makes the assumption that you already have Forge installed, if not then you
 
 3. Launch Minecraft, **Meowtils** will be loaded.
 
-![Meowtils Installer Forge](../assets/forge_install.png)
+![Meowtils Installer Forge](./assets/forge_install.png)
 
 ### Forge Uninstall:
 
@@ -79,7 +79,7 @@ While using **Oneclient**, there is already a way to add mods through their laun
 
 3. Launch Minecraft, **Meowtils** will be loaded.
 
-![Meowtils Installer Ornithe](../assets/ornithe_install.png)
+![Meowtils Installer Ornithe](./assets/ornithe_install.png)
 
 ### Oneclient Uninstall:
 
@@ -96,15 +96,15 @@ _This creates a folder in the same directory with necessary files, do not delete
 
 4. Enable advanced mode, next to the search bar:
 
-    ![Lunar advanced mode](../assets/advanced-mode.png)
+    ![Lunar advanced mode](./assets/advanced-mode.png)
 
 5. Navigate to the **Game Settings** section, scroll down until you find the **JVM Arguments** box, then paste the **JVM Arguments** that were copied when installing **Meowtils**.
 
 6. If visible, click the save icon:
 
-    ![Lunar save icon](../assets/save-icon.png)
+    ![Lunar save icon](./assets/save-icon.png)
 
-![Meowtils Installer Lunar](../assets/lunar_install.png)
+![Meowtils Installer Lunar](./assets/lunar_install.png)
 
 ### Lunar Uninstall:
 
@@ -131,7 +131,7 @@ _This creates a folder in the same directory with necessary files, do not delete
 
 3. Launch Badlion through the Lunar Launcher, **Meowtils** will be loaded.
 
-![Meowtils Installer Badlion](../assets/badlion_install.png)
+![Meowtils Installer Badlion](./assets/badlion_install.png)
 
 ### Badlion Uninstall:
 

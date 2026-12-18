@@ -182,7 +182,7 @@ Your config will be reset.
 ---
 
 - Added **Lunar Client** support.   
-  _[Installation Guide](https://docs.meowtils.dev/guides/installation/#lunar-client)._
+  _[Installation Guide](https://docs.meowtils.dev/installation/#lunar-client)._
 
 - Added **Extensions**.   
   _**Extensions** are like scripts, you can add your own features. More can be read [**HERE**](https://docs.meowtils.dev/extensions/introduction/)._

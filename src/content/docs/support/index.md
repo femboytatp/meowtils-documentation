@@ -4,7 +4,7 @@ title: "Meowtils Support"
 
 ## Here you can:
 
-- [**Installation Guide**](/guides/installation/)
+- [**Installation Guide**](/installation/)
 
 - [**Usage Guide**](/guides/basic-usage/)
 

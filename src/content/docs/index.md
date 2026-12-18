@@ -32,7 +32,7 @@ The only official places to download **Meowtils**:
 <span class="mdi mdi-check-circle-outline soon"></span> Coming Soon
 <span class="mdi mdi-circle-outline no"></span> Not Supported
 
-[**Installation Guide**](/guides/installation/)
+[**Installation Guide**](/installation/)
 
 ## Features
 

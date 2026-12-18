@@ -8,7 +8,7 @@ This requires you to register a [GitHub account](https://github.com/signup), alt
 
 ---
 
-- Installation guide: [Meowtils Installation](/guides/installation/)
+- Installation guide: [Meowtils Installation](/installation/)
 
 - Usage guide: [Basic Usage](/guides/basic-usage/)
 
