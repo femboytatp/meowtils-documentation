@@ -47,10 +47,10 @@ If you use Lunar Client, you will need to run the installation steps again.
 
 - Added **Tweaks** module.   
   _This module may have a few issues depending on mods/environment._
-    -Show own nametag
-    -Fix nametag rotation (relevant on vanilla/forge with no mods)
-    -Disable dynamic FOV (disable if you use Optifine zoom, this is broken ATM)
-    -No hurt cam
+    - Show own nametag
+    - Fix nametag rotation (relevant on vanilla/forge with no mods)
+    - Disable dynamic FOV (disable if you use Optifine zoom, this is broken ATM)
+    - No hurt cam
 
 - Added arrow option to Meowtils prefix (replaces brackets).
 
@@ -71,9 +71,9 @@ If you use Lunar Client, you will need to run the installation steps again.
   _If you are using **Lunar Client**, disable sword option in their animations mod. For Badlion client keep their animations mod enabled. Other animation mods are untested - please test before reporting issues._
 
 - Added modes to **AutoChest**.   
-    -Auto: Acts as old AutoChest
-    -On key: Doesn't activate unless you click the bound keys for deposit/take
-    -On scroll: Deposit/take depending on scroll-wheel direction
+    - Auto: Acts as old AutoChest   
+    - On key: Doesn't activate unless you click the bound keys for deposit/take   
+    - On scroll: Deposit/take depending on scroll-wheel direction
 
 ### Changed
 
