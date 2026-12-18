@@ -3,7 +3,7 @@ title: "Changelog"
 ---
 
 ## **Version 2.1.0**
-_Nov 16 2026_
+Released: _Nov 16 2026_
 
 :::note{icon="pencil"}
 If you use Lunar Client, you will need to run the installation steps again.
@@ -131,8 +131,10 @@ If you use Lunar Client, you will need to run the installation steps again.
 
 - Removed Urchin cache file.
 
+---
+
 ## **Version 2.0.1**
-_Jun 28 2026_
+Released: _Jun 28 2026_
 
 ### Added
 
@@ -158,8 +160,10 @@ _Jun 28 2026_
 
 - Potentially fixed crash with "ItemPhysic Lite" mod.
 
+---
+
 ## **Version 2.0.0**
-_Jun 25 2026_
+Released: _Jun 25 2026_
 
 :::note{icon="pencil"}
 Your config will be reset.
@@ -317,3 +321,5 @@ Your config will be reset.
   _Many improvements in terms of general performance, overall memory usage, and GUI._
 
 - More silent bug fixes.
+
+---
