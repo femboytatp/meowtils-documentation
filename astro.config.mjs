@@ -220,6 +220,7 @@ export default defineConfig({
 				collapsed: true,
 				items: [
 					{ label: 'Overview', slug: 'support' },
+					{ label: 'Changelog', slug: 'support/changelog' },
 					{ label: 'Safety', slug: 'support/safety' },
 					{ label: 'Request Help', slug: 'support/request-help' },
 					{ label: 'Report Bug', slug: 'support/report-bug' },
