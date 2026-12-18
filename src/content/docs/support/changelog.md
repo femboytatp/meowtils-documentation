@@ -3,13 +3,15 @@ title: "Changelog"
 ---
 
 ## **Version 2.1.0**
-Released: _Nov 16 2026_
+Released: **_Nov 16 2026_**
 
 :::note{icon="pencil"}
 If you use Lunar Client, you will need to run the installation steps again.
 :::
 
 ### Added
+
+---
 
 - Added Badlion Client support.   
   _Install it through the installer._
@@ -70,6 +72,8 @@ If you use Lunar Client, you will need to run the installation steps again.
 
 ### Changed
 
+---
+
 - Moved all API keys to **Settings** module.   
   _When you add a **Hypixel** or **Coral** API key, add them in the **Settings** module._
 
@@ -88,6 +92,8 @@ If you use Lunar Client, you will need to run the installation steps again.
 - Made dump key in **AutoChest** exclude items that cannot be deposited into enderchest.
 
 ### Fixed
+
+---
 
 - Fixed **AutoChest** not working properly for ender chest on Hypixel.
 
@@ -126,17 +132,19 @@ If you use Lunar Client, you will need to run the installation steps again.
 
 ### Removed
 
+---
+
 - Removed **Notifications** module & moved the options to the **Settings** module.
   _This will reset your previous settings related to notifications._
 
 - Removed Urchin cache file.
 
----
-
 ## **Version 2.0.1**
-Released: _Jun 28 2026_
+Released: **_Jun 28 2026_**
 
 ### Added
+
+---
 
 - Added **PickupAlerts** module.
   _Alerts you in chat when another player picks up selected item._
@@ -153,6 +161,8 @@ Released: _Jun 28 2026_
 
 ### Fixed
 
+---
+
 - Fixed **AutoChest** not working on Hypixel after Bedwars update.
 
 - Fixed `/shout` command not working properly.
@@ -160,16 +170,16 @@ Released: _Jun 28 2026_
 
 - Potentially fixed crash with "ItemPhysic Lite" mod.
 
----
-
 ## **Version 2.0.0**
-Released: _Jun 25 2026_
+Released: **_Jun 25 2026_**
 
 :::note{icon="pencil"}
 Your config will be reset.
 :::
 
 ### Added
+
+---
 
 - Added **Lunar Client** support.   
   _[Installation Guide](https://docs.meowtils.dev/guides/installation/#lunar-client)._
@@ -302,6 +312,8 @@ Your config will be reset.
 
 ### Changed
 
+---
+
 - Reworked "TimeWarpDisplay", now called **PearlDetector**.
     - Fixed some issues.
     - Added pearl thrown alerts.
@@ -315,11 +327,11 @@ Your config will be reset.
 
 ### Fixed
 
+---
+
 - Fixed **BlockCount** not displaying total blocks if using **AutoSwap**.
 
 - Performance improvements.   
   _Many improvements in terms of general performance, overall memory usage, and GUI._
 
 - More silent bug fixes.
-
----
