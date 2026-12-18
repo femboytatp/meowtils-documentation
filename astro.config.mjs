@@ -24,6 +24,18 @@ export default defineConfig({
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.meowtils.dev/meowtils.png' } },
 				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
 				{ tag: 'meta', attrs: { name: 'author', content: 'tatp' } },
+				{
+					tag: 'script',
+					content: `document.addEventListener('click', (e) => {
+	const a = e.target.closest('.sl-anchor-link');
+	if (!a || !navigator.clipboard) return;
+	e.preventDefault();
+	navigator.clipboard.writeText(a.href).then(
+		() => history.replaceState(null, '', a.hash),
+		() => { location.hash = a.hash; }
+	);
+});`,
+				},
 			],
 			social: [
 				{ icon: 'github', label: 'Meowtils Repository', href: 'https://github.com/femboytatp/meowtils' },
