@@ -52,4 +52,4 @@ This will change the color for your own timer depending on how much time you hav
 
 ## Show prefix
 
-Adds `Protection:` in front of your timer.
+Adds **Protection:** in front of your timer.

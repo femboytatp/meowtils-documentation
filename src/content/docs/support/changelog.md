@@ -142,53 +142,52 @@ _**Note: If this is still broken for you report the issue, and try disabling sho
 - Potentially fixed crash with "ItemPhysic Lite" mod.
 
 ## Version 2.0.0
+_Jun 25 2026_
 
 :::note{icon="pencil"}
 Your config will be reset.
 :::
 
+### Added
+
 - Added **Lunar Client** support.   
-_[Installation Guide](https://docs.meowtils.dev/guides/installation/#lunar-client)._
+  _[Installation Guide](https://docs.meowtils.dev/guides/installation/#lunar-client)._
 
 - Added **Extensions**.   
-_**Extensions** are like scripts, you can add your own features. More can be read [**HERE**](https://docs.meowtils.dev/extensions/introduction/)._
+  _**Extensions** are like scripts, you can add your own features. More can be read [**HERE**](https://docs.meowtils.dev/extensions/introduction/)._
 
-- Updated **Stats**.   
-    - Added keyless mode.   
+- Updated **Stats**.
+    - Added keyless mode.
     - Added Skywars stats.
-    - Display in nametags.   
-    - Auto-check for chat messages.   
-    - Added **Urchin** support.   
-    - Many improvements and customization.   
- 
-    **Commands:**   
+    - Display in nametags.
+    - Auto-check for chat messages.
+    - Added **Urchin** support.
+    - Many improvements and customization.
+
+  **Commands:**
     - `/info` - Shows basic info.
     - `/playerstatus` - Current status of that player.
     - `/recent` - Recently played games.
 
-    _This will receive more updates in the future with more features & support for more gamemodes._
+  _This will receive more updates in the future with more features & support for more gamemodes._
 
 - Added feature modes, you can now disable disallowed modules to comply with server rules.   
-_[Server Safety Guide](https://docs.meowtils.dev/guides/server-safety/)_
+  _[Server Safety Guide](https://docs.meowtils.dev/guides/server-safety/)_
 
 - Added **Animations** module.   
-_FakeAutoBlock module was moved to this as well._
+  _FakeAutoBlock module was moved to this as well._
 
 - Added **AntiMisplace** module.
 
 - Added multiple capes & GIF support.   
-_You can now have several capes to select from, as well as animated ones. [Cape Module](https://docs.meowtils.dev/modules/render/cape/)._
+  _You can now have several capes to select from, as well as animated ones. [Cape Module](https://docs.meowtils.dev/modules/render/cape/)._
 
 - Added **Requeue** module.
     - AutoRequeue option.
     - Requeue bind.
- 
-- Reworked "TimeWarpDisplay", now called **PearlDetector**.
-    - Fixed some issues.
-    - Added pearl thrown alerts.
- 
+
 - Added **Indicators** module.   
-_Displays an ESP box on selected projectiles._
+  _Displays an ESP box on selected projectiles._
 
 - Added **ItemESP** module.
 
@@ -196,15 +195,15 @@ _Displays an ESP box on selected projectiles._
 
 - Added **TimeChanger** module.
 
-- Updated **Denicker**.   
-    - Color option.   
-    - Icon options.   
+- Updated **Denicker**.
+    - Color option.
+    - Icon options.
     - Ignore teammates option.
- 
-- Updated **ResourceTracker**.   
-    - Stack messages.   
-    - Sound mode.   
-    - Tracker HUD.   
+
+- Updated **ResourceTracker**.
+    - Stack messages.
+    - Sound mode.
+    - Tracker HUD.
 
 - Added **BedESP** module.
 
@@ -214,23 +213,23 @@ _Displays an ESP box on selected projectiles._
 
 - Added **ItemScale** module.
 
-- Updated **ItemHighlight** module.   
-    - Color customization.   
-    - Opacity customization.   
-    - Prevent drops.   
+- Updated **ItemHighlight** module.
+    - Color customization.
+    - Opacity customization.
+    - Prevent drops.
     - Item lists.
 
-    _And more, view all on docs [ItemHighlight](https://docs.meowtils.dev/modules/skywars/itemhighlight/)._
+  _And more, view all on docs [ItemHighlight](https://docs.meowtils.dev/modules/skywars/itemhighlight/)._
 
-- Updated **SkywarsAlerts**.   
-    - Added more customization.   
+- Updated **SkywarsAlerts**.
+    - Added more customization.
     - Added name icons.
 
 - Added **SessionStats** module.   
-    _This is BedwarsCounter & SkywarsCounter combined with improvements._
+  _This is BedwarsCounter & SkywarsCounter combined with improvements._
 
 - Added **PartyNotifier** module.   
-_Previously known as "Notify", this sends notifications to your party chat. You are able to customize messages as well._
+  _Previously known as "Notify", this sends notifications to your party chat. You are able to customize messages as well._
 
 - Added **NoParticles** module.
 
@@ -245,15 +244,15 @@ _Previously known as "Notify", this sends notifications to your party chat. You 
 - Added **GhostHand** module.
 
 - Added **ChatFilter** module.   
-_This replaces the old "ChatCleaner" module._
+  _This replaces the old "ChatCleaner" module._
 
 - Added **AutoBlacklist** module.
 
 - **GUI** improvements.   
-_Added new components, improved existing ones, and more._
+  _Added new components, improved existing ones, and more._
 
 - Added **Friends** list.   
-_Players in your friends list will have a gold star next to their name, additionally you can make modules ignore sending alerts for them._
+  _Players in your friends list will have a gold star next to their name, additionally you can make modules ignore sending alerts for them._
 
 - Added **Icons** customization.
 
@@ -261,39 +260,43 @@ _Players in your friends list will have a gold star next to their name, addition
 
 - Added scrolling to the **GUI**.
 
-- Made **ItemAlerts** items individually selectable again.
-
-- Moved **AntiBot** to **Teams** module.
-
 - Added short name options to **UpgradeHUD**.
 
-- Added some notifications to the **Notifications** module.   
-    - Mod conflicts.   
-    - Shout cooldown.   
+- Added some notifications to the **Notifications** module.
+    - Mod conflicts.
+    - Shout cooldown.
     - Bedwars challenge active.
 
 - Added reminder to **TrapNotifier**.
 
 - Added opacity to **BreakProgress**.
 
-- Fixed **BlockCount** not displaying total blocks if using **AutoSwap**.
-
 - Added "show locked slot" for **HotbarLock**.
 
-- Renamed "HealthInfo" to **HealthDisplay**.   
-_The ESP is now moved to its own module called **HealthESP**._
-
 - Added toast notifications.   
-_You can change preference in the Notifications module._
+  _You can change preference in the Notifications module._
 
 - Added `/meowtilsgui` command.   
-_This opens the GUI._
+  _This opens the GUI._
+
+### Changed
+
+- Reworked "TimeWarpDisplay", now called **PearlDetector**.
+    - Fixed some issues.
+    - Added pearl thrown alerts.
+
+- Moved **AntiBot** to **Teams** module.
+
+- Made **ItemAlerts** items individually selectable again.
+
+- Renamed "HealthInfo" to **HealthDisplay**.   
+  _The ESP is now moved to its own module called **HealthESP**._
+
+### Fixed
+
+- Fixed **BlockCount** not displaying total blocks if using **AutoSwap**.
 
 - Performance improvements.   
-_Many improvements in terms of general performance, overall memory usage, and GUI._
+  _Many improvements in terms of general performance, overall memory usage, and GUI._
 
-- Bug fixes.   
-_Many bug fixes._
-
-- And.. much more!   
-_Most changes are not mentioned here._
+- More silent bug fixes.
