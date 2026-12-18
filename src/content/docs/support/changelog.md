@@ -121,23 +121,27 @@ _This allows you to retransform classes & apply  hooks at runtime, essentially p
 
 ## Version 2.0.1
 
+### Added
+
 - Added **PickupAlerts** module.
-_Alerts you in chat when another player picks up selected item._
+  _Alerts you in chat when another player picks up selected item._
 
 - Added "Arms" mode to **AccountHider**.
-_Allows you to set the arm thickness for your skin._
+  _Allows you to set the arm thickness for your skin._
+
+- Added Enderchest/Chest options to **AutoChest**.
+  _You can now select which chests this should work for._
+
+- Added "Take" & "Dump" binds to **AutoChest**.
+  _This will allow you to either take resources from the chest, or dump all items including gear._
+  [docs.meowtils.dev](https://docs.meowtils.dev/modules/advanced/autochest/)
+
+### Fixed
 
 - Fixed **AutoChest** not working on Hypixel after Bedwars update.
 
-- Added Enderchest/Chest options to **AutoChest**.
-_You can now select which chests this should work for._
-
-- Added "Take" & "Dump" binds to **AutoChest**.
-_This will allow you to either take resources from the chest, or dump all items including gear._
-[docs.meowtils.dev](https://docs.meowtils.dev/modules/advanced/autochest/)
-
 - Fixed `/shout` command not working properly.
-_**Note: If this is still broken for you report the issue, and try disabling shout cooldown in Notifications module.**_
+  _**Note: If this is still broken for you report the issue, and try disabling shout cooldown in Notifications module.**_
 
 - Potentially fixed crash with "ItemPhysic Lite" mod.
 
