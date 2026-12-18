@@ -70,6 +70,11 @@ If you use Lunar Client, you will need to run the installation steps again.
 - Added sword animation modes to **Animations** module.   
   _If you are using **Lunar Client**, disable sword option in their animations mod. For Badlion client keep their animations mod enabled. Other animation mods are untested - please test before reporting issues._
 
+- Added modes to **AutoChest**.   
+    -Auto: Acts as old AutoChest
+    -On key: Doesn't activate unless you click the bound keys for deposit/take
+    -On scroll: Deposit/take depending on scroll-wheel direction
+
 ### Changed
 
 ---
@@ -122,11 +127,6 @@ If you use Lunar Client, you will need to run the installation steps again.
 - Fixed opacity not being accurate in some modules.
 
 - Fixed duplicate check in **ShopHelper** module not working properly.
-
-- Added modes to **AutoChest**.   
-    -Auto: Acts as old AutoChest
-    -On key: Doesn't activate unless you click the bound keys for deposit/take
-    -On scroll: Deposit/take depending on scroll-wheel direction
 
 - Bug fixes.
 
