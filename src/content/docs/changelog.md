@@ -2,6 +2,101 @@
 title: "Changelog"
 ---
 
+## **Version 2.2.0**
+Released: **_Dec 19 2026_**
+
+### Added
+
+---
+
+- Added more **EventTimers** customization.
+
+- Added "Disable when final" option to **AutoChest**.
+  _This will disable AutoChest when you no longer have a bed._
+
+- Added spawn alert notifications to **EventTimers**.
+  _Tells you in chat when resources are about to spawn._
+
+- Added **StrengthESP** vignette option.
+
+- Added **StrengthESP** timer bar option.
+
+- Added **AntiDebuff** module.
+
+- Added "Double drop confirm" for **HotbarLock** module.
+
+- Added detection for punch bows in **ItemAlerts**.
+  _It will now say if someone is holding a bow with power or punch enchant._
+
+- Added **ArrowCounter** module.
+
+- Added **RespawnTimer** module.
+  _This shows spawn protection for yourself or other players._
+
+- Updated **AutoSwap**.
+  - Added delay option
+  - Added specific "On Attack" options
+  - Added swapping & priority for knockback items
+  - Added void mode
+
+### Fixed
+
+---
+
+- Fixed certain events not working on Badlion causing several features to break.
+
+- Fixed **ResourceTracker** not working with ender chests after Bedwars update.
+
+- Fixed **ResourceTracker** not counting items when you punch to deposit on Hypixel.
+
+- Fixed **BedESP** not working in replays if you use "Bedwars only".
+
+- Fixed **PartyDetector** HUD sometimes not showing.
+
+- Fixed inaccurate timings for **EventTimers**.
+
+- Fixed **BedTracker** not removing bed position after bed gone event.
+
+- Fixed `/meowtils` command not working (only /meow did), now both work.
+
+- Fixed **ItemScale** module not working on Badlion & Vanilla.
+
+- Fixed several issues with **SessionStats**.
+
+- Fixed **AutoStairs** module jumping on the last stair.
+
+- Fixed **BreakProgress** sometimes showing 0% on all targeted blocks due to other clients/mods causing issues.
+
+- Fixed ModConflictWarning error on Oneclient.
+
+### Changed
+
+---
+
+- Changed how bot check works in replays, **Anti-Invis** & **HitBoxes** will now work in it (amongst other things).
+
+- Made Blacklist, Safelist & Default Nick icons look better on Vanilla.
+
+- Urchin will now work for players that talk in pre game in Bedwars.
+
+- Urchin tags will now only be requested while in a Bedwars or Skywars game.
+  _This was done because Urchin may revoke your key for requesting stats for inactive players too much. If your key no longer works, contact Urchin support and tell them you were using Meowtils._
+
+- Added back old Urchin tag cache.
+
+- Updated how `/meowcolor` command looks`.
+
+- Made it so you can remove players from the blacklist when clicking their blacklist warning message.
+
+- Auto-Update is now a global config, it will be enabled by default again so disable it again if you want to.
+
+### Other
+
+---
+
+- Made it so you can disable runtime hooks by adding `-Dmeowtils.disableRuntimeHooks` to JVM arguments.
+  _This disables support for runtime **Extension** hooks. In rare cases some clients may falsely flag this as an attempt to reverse & automatically ban you, we allow you to disable it in order to prevent issues._
+
 ## **Version 2.1.0**
 Released: **_Nov 16 2026_**
 
