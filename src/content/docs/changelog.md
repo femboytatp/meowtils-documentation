@@ -39,6 +39,9 @@ Released: **_Dec 19 2026_**
   - Added swapping & priority for knockback items
   - Added void mode
 
+- Added a way to hide modules in the GUI.
+  _[Hiding Modules](https://docs.meowtils.dev/guides/basic-usage/#hiding-modules)_
+
 ### Fixed
 
 ---
