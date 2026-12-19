@@ -187,7 +187,7 @@ If you use Lunar Client, you will need to run the installation steps again.
 - Improved scrolling.   
   _It now scrolls within the frame itself, and no longer uses the temporary system that just shifted the frame upwards._
 
-- Improved GUI on odd scales a bit more, it should no longer leave as many artifacts.
+- Improved GUI on odd scales a bit more, it should no longer leave as many artifacts.   
   **NOTE: Report any visual issues you have!**
 
 - Re-organized modules in the Meowtils category.
@@ -232,7 +232,7 @@ If you use Lunar Client, you will need to run the installation steps again.
 
 ---
 
-- Removed **Notifications** module & moved the options to the **Settings** module.
+- Removed **Notifications** module & moved the options to the **Settings** module.   
   _This will reset your previous settings related to notifications._
 
 - Removed Urchin cache file.
@@ -244,17 +244,17 @@ Released: **_Jun 28 2026_**
 
 ---
 
-- Added **PickupAlerts** module.
+- Added **PickupAlerts** module.   
   _Alerts you in chat when another player picks up selected item._
 
-- Added "Arms" mode to **AccountHider**.
+- Added "Arms" mode to **AccountHider**.   
   _Allows you to set the arm thickness for your skin._
 
-- Added Enderchest/Chest options to **AutoChest**.
+- Added Enderchest/Chest options to **AutoChest**.   
   _You can now select which chests this should work for._
 
-- Added "Take" & "Dump" binds to **AutoChest**.
-  _This will allow you to either take resources from the chest, or dump all items including gear._
+- Added "Take" & "Dump" binds to **AutoChest**.   
+  _This will allow you to either take resources from the chest, or dump all items including gear._   
   [docs.meowtils.dev](https://docs.meowtils.dev/modules/advanced/autochest/)
 
 ### Fixed
@@ -263,7 +263,7 @@ Released: **_Jun 28 2026_**
 
 - Fixed **AutoChest** not working on Hypixel after Bedwars update.
 
-- Fixed `/shout` command not working properly.
+- Fixed `/shout` command not working properly.   
   _**Note: If this is still broken for you report the issue, and try disabling shout cooldown in Notifications module.**_
 
 - Potentially fixed crash with "ItemPhysic Lite" mod.
