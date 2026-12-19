@@ -4,7 +4,7 @@ tags:
   - blatant
 ---
 
-#### Automatically swap slots during certain events..
+#### Automatically swap slots during certain events.
 
 :::warning
 This automatically swaps slots for you, which might be detected on advanced anticheats.
