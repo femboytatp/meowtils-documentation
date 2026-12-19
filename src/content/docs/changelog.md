@@ -11,10 +11,10 @@ Released: **_Dec 19 2026_**
 
 - Added more **EventTimers** customization.
 
-- Added "Disable when final" option to **AutoChest**.
+- Added "Disable when final" option to **AutoChest**.   
   _This will disable AutoChest when you no longer have a bed._
 
-- Added spawn alert notifications to **EventTimers**.
+- Added spawn alert notifications to **EventTimers**.   
   _Tells you in chat when resources are about to spawn._
 
 - Added **StrengthESP** vignette option.
@@ -25,12 +25,12 @@ Released: **_Dec 19 2026_**
 
 - Added "Double drop confirm" for **HotbarLock** module.
 
-- Added detection for punch bows in **ItemAlerts**.
+- Added detection for punch bows in **ItemAlerts**.   
   _It will now say if someone is holding a bow with power or punch enchant._
 
 - Added **ArrowCounter** module.
 
-- Added **RespawnTimer** module.
+- Added **RespawnTimer** module.   
   _This shows spawn protection for yourself or other players._
 
 - Updated **AutoSwap**.
@@ -79,7 +79,7 @@ Released: **_Dec 19 2026_**
 
 - Urchin will now work for players that talk in pre game in Bedwars.
 
-- Urchin tags will now only be requested while in a Bedwars or Skywars game.
+- Urchin tags will now only be requested while in a Bedwars or Skywars game.   
   _This was done because Urchin may revoke your key for requesting stats for inactive players too much. If your key no longer works, contact Urchin support and tell them you were using Meowtils._
 
 - Added back old Urchin tag cache.
@@ -94,7 +94,7 @@ Released: **_Dec 19 2026_**
 
 ---
 
-- Made it so you can disable runtime hooks by adding `-Dmeowtils.disableRuntimeHooks` to JVM arguments.
+- Made it so you can disable runtime hooks by adding `-Dmeowtils.disableRuntimeHooks` to JVM arguments.   
   _This disables support for runtime **Extension** hooks. In rare cases some clients may falsely flag this as an attempt to reverse & automatically ban you, we allow you to disable it in order to prevent issues._
 
 ## **Version 2.1.0**
