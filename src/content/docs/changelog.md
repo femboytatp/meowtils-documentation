@@ -42,6 +42,27 @@ Released: **_Dec 19 2026_**
 - Added a way to hide modules in the GUI.
   _[Hiding Modules](https://docs.meowtils.dev/guides/basic-usage/#hiding-modules)_
 
+### Changed
+
+---
+
+- Changed how bot check works in replays, **Anti-Invis** & **HitBoxes** will now work in it (amongst other things).
+
+- Made Blacklist, Safelist & Default Nick icons look better on Vanilla.
+
+- Urchin will now work for players that talk in pre game in Bedwars.
+
+- Urchin tags will now only be requested while in a Bedwars or Skywars game.   
+  _This was done because Urchin may revoke your key for requesting stats for inactive players too much. If your key no longer works, contact Urchin support and tell them you were using Meowtils._
+
+- Added back old Urchin tag cache.
+
+- Updated how `/meowcolor` command looks.
+
+- Made it so you can remove players from the blacklist when clicking their blacklist warning message.
+
+- Auto-Update is now a global config, it will be enabled by default again so disable it again if you want to.
+
 ### Fixed
 
 ---
@@ -71,27 +92,6 @@ Released: **_Dec 19 2026_**
 - Fixed **BreakProgress** sometimes showing 0% on all targeted blocks due to other clients/mods causing issues.
 
 - Fixed ModConflictWarning error on Oneclient.
-
-### Changed
-
----
-
-- Changed how bot check works in replays, **Anti-Invis** & **HitBoxes** will now work in it (amongst other things).
-
-- Made Blacklist, Safelist & Default Nick icons look better on Vanilla.
-
-- Urchin will now work for players that talk in pre game in Bedwars.
-
-- Urchin tags will now only be requested while in a Bedwars or Skywars game.   
-  _This was done because Urchin may revoke your key for requesting stats for inactive players too much. If your key no longer works, contact Urchin support and tell them you were using Meowtils._
-
-- Added back old Urchin tag cache.
-
-- Updated how `/meowcolor` command looks.
-
-- Made it so you can remove players from the blacklist when clicking their blacklist warning message.
-
-- Auto-Update is now a global config, it will be enabled by default again so disable it again if you want to.
 
 ### Other
 

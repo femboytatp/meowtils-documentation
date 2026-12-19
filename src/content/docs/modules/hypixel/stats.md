@@ -92,7 +92,8 @@ This requires you to set a Coral API key in the [Settings Module](/modules/meowt
 
 ### Check Urchin API
 
-Will check if a player is in the Urchin blacklist.
+Will check if a player is in the Urchin blacklist.   
+_Automatic checks only work in Bedwars & Skywars._
 
 ### Ignore self
 
