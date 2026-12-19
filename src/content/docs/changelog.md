@@ -84,7 +84,7 @@ Released: **_Dec 19 2026_**
 
 - Added back old Urchin tag cache.
 
-- Updated how `/meowcolor` command looks`.
+- Updated how `/meowcolor` command looks.
 
 - Made it so you can remove players from the blacklist when clicking their blacklist warning message.
 
