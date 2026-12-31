@@ -52,16 +52,39 @@ html {
 	}
 }
 
+/* The top bar (Header.astro), as big as on meowtils.dev */
+:root {
+	--sl-nav-height: 3.75rem;
+	--sl-menu-button-size: 2.5rem;
+	--nav-text: ghostwhite;
+	--nav-hover: rgb(255 255 255 / 6%);
+	--nav-menu: #1f1f1f;
+	--nav-shadow: 50%;
+}
+:root[data-theme='light'] {
+	--nav-text: var(--sl-color-white);
+	--nav-hover: rgb(0 0 0 / 6%);
+	--nav-menu: #fff;
+	--nav-shadow: 15%;
+}
+:root header.header {
+	padding: 0 calc(0.5rem + var(--sl-menu-button-size)) 0 0.5rem;
+}
+:root .sl-menu-button {
+	--sl-nav-pad-x: 0.5rem;
+	align-items: center;
+	justify-content: center;
+	border-radius: 8px;
+	background: none;
+	color: var(--nav-text);
+	font-size: 1.5rem;
+}
 @media (min-width: 50rem) {
-	div.header {
-		display: flex;
+	:root {
+		--sl-nav-height: 4.25rem;
 	}
-	div.header > div:has(> site-search) {
-		margin-inline-start: auto;
-		flex: 0 1 22rem; /* Search box */
-	}
-	div.header site-search {
-		width: 100%;
+	:root header.header {
+		padding: 0 1.25rem;
 	}
 }
 

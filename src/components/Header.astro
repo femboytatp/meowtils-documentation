@@ -1,0 +1,261 @@
+---
+// The same bar as on meowtils.dev, plus search and the light/dark button.
+// If the bar changes there (views/layout.html.erb), change it here too.
+import { Icon } from '@astrojs/starlight/components';
+import Search from 'virtual:starlight/components/Search';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import logo from '../content/docs/assets/meowtils.png';
+import logoHover from '../content/docs/assets/meowtils_cute.png';
+
+const site = 'https://meowtils.dev';
+const tools = [
+	{ label: 'Mapping viewer', href: `${site}/mappings` },
+	{ label: 'Source viewer', href: `${site}/mappings/source` },
+	{ label: 'Log sharing', href: `${site}/mappings/translate` },
+];
+---
+
+<div class="nav">
+	<a class="nav-logo" href={`${site}/`} aria-label="Meowtils home">
+		<img src={logo.src} alt="" width="56" height="56" />
+		<img class="hover" src={logoHover.src} alt="" width="56" height="56" />
+	</a>
+	<a class="nav-link print:hidden" href={`${site}/demo`}>Demo</a>
+	<details class="nav-menu print:hidden">
+		<summary class="nav-link">Tools</summary>
+		<ul>
+			{tools.map(({ label, href }) => <li><a {href}>{label}</a></li>)}
+		</ul>
+	</details>
+	<a class="nav-link current print:hidden" href="/">Docs</a>
+	<div class="nav-end print:hidden">
+		<Search />
+		<div class="wide"><ThemeSelect /></div>
+		<a class="nav-icon wide" href="https://discord.gg/XVrHPaMGGv" rel="me" aria-label="Discord" title="Discord">
+			<Icon name="discord" />
+		</a>
+		<a class="nav-icon wide" href="https://github.com/femboytatp/meowtils" rel="me" aria-label="GitHub" title="GitHub">
+			<Icon name="github" />
+		</a>
+	</div>
+</div>
+
+<style>
+	.nav {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) repeat(3, auto) minmax(0, 1fr);
+		align-items: center;
+		gap: 0.25rem;
+		height: 100%;
+	}
+
+	.nav-logo {
+		display: grid;
+		width: 3.5rem;
+	}
+	.nav-logo img {
+		grid-area: 1 / 1;
+		width: 100%;
+		height: auto;
+	}
+	.nav-logo .hover,
+	.nav-logo:hover img {
+		opacity: 0;
+	}
+	.nav-logo:hover .hover {
+		opacity: 1;
+	}
+	:global([data-theme='light']) .nav-logo img {
+		filter: brightness(0);
+	}
+
+	.nav-link {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		height: 2.6rem;
+		padding: 0 1rem;
+		border-radius: 8px;
+		color: var(--nav-text);
+		font-size: 1.3rem;
+		line-height: normal;
+		text-decoration: none;
+		transition: background 0.15s ease;
+	}
+	.nav-link:hover,
+	.nav-menu[open] .nav-link,
+	.nav-menu li a:hover,
+	.nav-menu li a:focus-visible {
+		background: var(--nav-hover);
+	}
+	.nav-link.current {
+		color: var(--sl-color-text-accent);
+	}
+
+	.nav-menu {
+		position: relative;
+	}
+	.nav-menu summary {
+		list-style: none;
+		cursor: pointer;
+	}
+	.nav-menu summary::-webkit-details-marker {
+		display: none;
+	}
+	/* The arrow */
+	.nav-menu summary::after {
+		content: '';
+		width: 0.35rem;
+		height: 0.35rem;
+		box-sizing: content-box;
+		border: solid currentcolor;
+		border-width: 0 1.5px 1.5px 0;
+		transform: translateY(-25%) rotate(45deg);
+	}
+	.nav-menu[open] summary::after {
+		transform: translateY(25%) rotate(225deg);
+	}
+	.nav-menu ul {
+		position: absolute;
+		top: calc(100% + 0.5rem);
+		left: 0;
+		z-index: 10;
+		width: max-content;
+		margin: 0;
+		padding: 0.4rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 12px;
+		background: var(--nav-menu);
+		box-shadow: 0 8px 24px rgb(0 0 0 / var(--nav-shadow));
+		list-style: none;
+	}
+	.nav-menu li a {
+		display: block;
+		padding: 0.55rem 0.8rem;
+		border-radius: 8px;
+		color: var(--nav-text);
+		line-height: normal;
+		text-decoration: none;
+	}
+
+	.nav-end {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		min-width: 0;
+		margin-right: 0.5rem; /* GitHub is in the same place too */
+	}
+	.nav-end :global(site-search) {
+		display: block;
+		width: 13rem;
+		min-width: 0;
+		margin-right: 0.6rem;
+	}
+	.nav-icon {
+		display: flex;
+		padding: 0.5rem;
+		border-radius: 8px;
+		color: var(--nav-text);
+		transition: background 0.15s ease;
+	}
+	.nav-icon:hover {
+		background: var(--nav-hover);
+	}
+	.nav-icon svg {
+		width: 1.6rem;
+		height: 1.6rem;
+	}
+	.wide :global(button) {
+		padding: 0.5rem;
+		border-radius: 8px;
+		color: var(--nav-text);
+		font-size: 1.5rem;
+	}
+	.wide :global(button:hover) {
+		background: var(--nav-hover);
+		color: var(--nav-text);
+	}
+
+	/* No room for the search box, only its icon */
+	@media (max-width: 68rem) {
+		.nav-end :global(site-search) {
+			width: auto;
+			margin-right: 0;
+		}
+		.nav-end :global(site-search button[data-open-modal]) {
+			width: auto;
+			padding: 0.5rem;
+			border: 0;
+			border-radius: 8px;
+			background: none;
+			color: var(--nav-text);
+			font-size: 1.5rem;
+		}
+		.nav-end :global(site-search button[data-open-modal]:hover) {
+			background: var(--nav-hover);
+		}
+		.nav-end :global(site-search button[data-open-modal] > :is(span, kbd)) {
+			display: none !important;
+		}
+	}
+
+	/* Phones have the rest in the menu */
+	@media (max-width: 49.99rem) {
+		.nav {
+			gap: 0;
+		}
+		.nav-logo {
+			width: 3rem;
+		}
+		.nav-end {
+			margin-right: 0;
+		}
+		.nav-link {
+			padding: 0 0.55rem;
+			font-size: 1.1rem;
+		}
+		.wide {
+			display: none;
+		}
+		/* As wide as the screen */
+		.nav-menu {
+			position: static;
+		}
+		.nav-menu ul {
+			top: calc(100% + 0.25rem);
+			right: 0.5rem;
+			left: 0.5rem;
+			width: auto;
+		}
+	}
+	@media (max-width: 22rem) {
+		.nav-logo {
+			width: 2.5rem;
+		}
+		.nav-link {
+			padding: 0 0.35rem;
+		}
+	}
+</style>
+
+<script>
+	// The menu opens and closes without this. It only makes it close when you
+	// click elsewhere, press Escape or choose something.
+	const menu = document.querySelector<HTMLDetailsElement>('.nav-menu')!;
+	const closeMenu = () => {
+		menu.open = false;
+	};
+
+	document.addEventListener('click', ({ target }) => {
+		if (!menu.contains(target as Node) || (target as Element).closest('.nav-menu a')) closeMenu();
+	});
+	menu.addEventListener('focusout', ({ relatedTarget }) => {
+		// Without a target, the window lost focus or the click was on plain text
+		if (relatedTarget && !menu.contains(relatedTarget as Node)) closeMenu();
+	});
+	menu.addEventListener('keydown', ({ key }) => {
+		if (key !== 'Escape' || !menu.open) return;
+		closeMenu();
+		menu.querySelector('summary')!.focus();
+	});
+</script>
