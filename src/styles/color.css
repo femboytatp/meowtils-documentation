@@ -23,7 +23,3 @@
 	border-bottom: 1px solid var(--sl-color-hairline);
 	padding-bottom: 0.3rem;
 }
-
-:root[data-theme='light'] .site-title img {
-	filter: brightness(0);
-}
